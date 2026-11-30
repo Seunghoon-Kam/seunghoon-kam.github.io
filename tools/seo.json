@@ -2,11 +2,65 @@
   "pirate-roulette": {
     "ko": {
       "title": "해적 룰렛 게임 무료 - 복불복 파티 게임 앱",
-      "description": "휴대폰 하나로 돌려 가며 즐기는 해적 룰렛. 칼을 꽂다가 해적이 튀어 오르면 끝! 15·24·30칸을 고를 수 있는 복불복 벌칙 게임."
+      "description": "휴대폰 하나로 돌려 가며 즐기는 해적 룰렛. 칼을 꽂다가 해적이 튀어 오르면 끝! 15·24·30칸을 고를 수 있는 복불복 벌칙 게임.",
+      "guide": {
+        "howto": "해적 룰렛 하는 법",
+        "steps": [
+          "게임 전에 칸 수를 15, 24, 30 중에서 고르고, 해적이 튀어 오른 사람이 받을 벌칙을 정합니다.",
+          "손가락으로 통을 돌려 원하는 칸을 찾습니다.",
+          "빈칸을 눌러 칼을 꽂습니다. 해적이 그대로면 다음 사람에게 휴대폰을 넘깁니다.",
+          "숨겨진 한 칸을 건드리면 해적이 튀어 오르고 라운드가 끝납니다."
+        ],
+        "faq": [
+          [
+            "몇 칸으로 하면 좋나요?",
+            "짧게 한 판 하려면 15칸, 익숙한 방식은 24칸, 긴장감을 오래 끌고 싶으면 30칸을 고르세요."
+          ],
+          [
+            "휴대폰 한 대로 여럿이 할 수 있나요?",
+            "네. 차례마다 휴대폰을 다음 사람에게 건네며 즐깁니다."
+          ],
+          [
+            "소리와 진동을 끌 수 있나요?",
+            "설정에서 효과음과 진동을 각각 끄거나 켤 수 있습니다."
+          ],
+          [
+            "무료인가요?",
+            "App Store에서 무료로 내려받을 수 있습니다."
+          ]
+        ]
+      }
     },
     "en": {
       "title": "Pirate Roulette - Pass-and-Play Party Game",
-      "description": "Pass the phone, slide in a sword and see who makes the pirate pop. Play with 15, 24 or 30 slots."
+      "description": "Pass the phone, slide in a sword and see who makes the pirate pop. Play with 15, 24 or 30 slots.",
+      "guide": {
+        "howto": "How to play Pirate Roulette",
+        "steps": [
+          "Choose 15, 24 or 30 slots, and agree on what happens to whoever pops the pirate.",
+          "Swipe to turn the barrel and pick a slot.",
+          "Tap an empty slot to slide in a sword. If the pirate stays put, pass the phone on.",
+          "One hidden slot sends the pirate flying and ends the round."
+        ],
+        "faq": [
+          [
+            "How many slots should we use?",
+            "Use 15 for a quick game, 24 for the classic barrel, or 30 to draw out the suspense."
+          ],
+          [
+            "Can a group play on one phone?",
+            "Yes. Pass the phone to the next player after each turn."
+          ],
+          [
+            "Can I turn off sound and vibration?",
+            "Yes, each can be switched on or off in Settings."
+          ],
+          [
+            "Is it free?",
+            "It is a free download on the App Store."
+          ]
+        ]
+      }
     },
     "category": "GameApplication",
     "free": true
@@ -38,11 +92,65 @@
   "croc-roulette": {
     "ko": {
       "title": "악어 이빨 게임 무료 - 악어 룰렛 복불복 앱",
-      "description": "차례로 악어 이빨을 누르다 잘못 고르면 물려요. 두 명 이상이 즐기는 복불복 벌칙 파티 게임."
+      "description": "차례로 악어 이빨을 누르다 잘못 고르면 물려요. 두 명 이상이 즐기는 복불복 벌칙 파티 게임.",
+      "guide": {
+        "howto": "악어 룰렛 하는 법",
+        "steps": [
+          "두 명 이상이 모여 순서와 벌칙을 정합니다.",
+          "자기 차례에 악어 이빨 하나를 골라 누릅니다.",
+          "악어가 물지 않으면 다음 사람에게 차례를 넘깁니다.",
+          "잘못된 이빨을 누르면 악어가 뭅니다. 물린 사람이 벌칙을 받습니다."
+        ],
+        "faq": [
+          [
+            "몇 명이 할 수 있나요?",
+            "두 명 이상이 함께 즐기는 게임입니다."
+          ],
+          [
+            "어떤 자리에서 하기 좋나요?",
+            "파티나 친구·가족 모임에서 가볍게 내기나 벌칙을 정할 때 즐기기 좋습니다."
+          ],
+          [
+            "광고를 없앨 수 있나요?",
+            "광고 제거 옵션을 선택할 수 있습니다."
+          ],
+          [
+            "무료인가요?",
+            "App Store에서 무료로 내려받을 수 있습니다."
+          ]
+        ]
+      }
     },
     "en": {
       "title": "Croc Roulette - Crocodile Teeth Party Game",
-      "description": "Take turns pressing the crocodile's teeth. Pick the wrong one and get chomped. A quick party game for two or more."
+      "description": "Take turns pressing the crocodile's teeth. Pick the wrong one and get chomped. A quick party game for two or more.",
+      "guide": {
+        "howto": "How to play Croc Roulette",
+        "steps": [
+          "Gather two or more players and agree on the order and the forfeit.",
+          "On your turn, choose one of the crocodile's teeth and press it.",
+          "If the crocodile does not bite, pass the turn to the next player.",
+          "Press the wrong tooth and the crocodile bites. Whoever gets chomped takes the forfeit."
+        ],
+        "faq": [
+          [
+            "How many people can play?",
+            "It is a game for two or more players."
+          ],
+          [
+            "When is it a good pick?",
+            "At parties and get-togethers, or for quick dares with friends and family."
+          ],
+          [
+            "Can I remove ads?",
+            "Ad-free play is available as an option."
+          ],
+          [
+            "Is it free?",
+            "It is a free download on the App Store."
+          ]
+        ]
+      }
     },
     "category": "GameApplication",
     "free": true
