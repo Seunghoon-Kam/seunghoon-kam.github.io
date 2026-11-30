@@ -18,7 +18,7 @@ YEAR = 2026
 CONTACT = os.environ.get("SITE_CONTACT_EMAIL", "").strip()
 LANGS = ("en", "ko")
 # Search Console ownership tag for the root page. Keep it, or verification is lost.
-GOOGLE_VERIFICATION = "8K4xksHg82AallD9G5isOBGVQu9Yfgis9xv-zt3ch4c"
+GOOGLE_VERIFICATION = "HEcikb4TExFwgKP346WP6cUNvgYweTplcbcMYgx-Nco"
 T = {
     "en": {"subtitle": "Mobile App Developer", "back": "Back to Apps", "shots": "Screenshots",
            "shot": "screenshot", "icon": "icon",
