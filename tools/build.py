@@ -5,6 +5,7 @@ Run:  python3 tools/build.py
 The footer contact line comes from the SITE_CONTACT_EMAIL environment variable.
 Do not edit the generated HTML or sitemap.xml by hand.
 """
+import hashlib
 import json
 import os
 import re
@@ -17,6 +18,7 @@ SITE = "https://seunghoon-kam.github.io"
 YEAR = 2026
 CONTACT = os.environ.get("SITE_CONTACT_EMAIL", "").strip()
 LANGS = ("en", "ko")
+CSS_VERSION = hashlib.md5((ROOT / "assets/css/style.css").read_bytes()).hexdigest()[:8]
 # Search Console ownership tag for the root page. Keep it, or verification is lost.
 GOOGLE_VERIFICATION = "HEcikb4TExFwgKP346WP6cUNvgYweTplcbcMYgx-Nco"
 T = {
@@ -159,7 +161,7 @@ def page(lang, paths, title, description, image, header, body, jsonld):
     <meta property="og:description" content="{e(description)}">
     <meta property="og:url" content="{url}">
     <meta name="twitter:card" content="summary">{og_image}
-    <link rel="stylesheet" href="/assets/css/style.css">{redirect}
+    <link rel="stylesheet" href="/assets/css/style.css?v={CSS_VERSION}">{redirect}
     <script type="application/ld+json">{ld}</script>
 </head>
 <body>
