@@ -4,90 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>App - Kevin Kam</title>
-    <style>[v-cloak]{display:none!important}</style>
-    <link rel="stylesheet" href="./assets/css/style.css">
+    <!-- Keeps old app.html?app=slug links working: forwards to the static page. -->
+    <script>
+    (function () {
+        var slug = new URLSearchParams(location.search).get("app") || "";
+        var home = (navigator.language || "").indexOf("ko") === 0 ? "./ko/" : "./";
+        var file = location.protocol === "file:" ? "index.html" : "";
+        location.replace(/^[a-z0-9-]+$/.test(slug) ? home + "apps/" + slug + "/" + file : home + file);
+    })();
+    </script>
 </head>
 <body>
-    <div id="app" v-cloak>
-        <header class="detail-header">
-            <div class="container">
-                <a href="./index.html" class="back-link">&larr; {{ translations[currentLang].backToApps }}</a>
-            </div>
-        </header>
-
-        <main>
-            <div class="container">
-                <section v-if="app" class="app-detail">
-                    <div class="app-detail-header">
-                        <div class="app-detail-icon">
-                            <img
-                                v-if="app.appIconUrl"
-                                :src="app.appIconUrl"
-                                :alt="appName + ' icon'"
-                                class="app-detail-icon-img"
-                                @error="handleImageError($event)"
-                            />
-                            <span v-else class="app-icon-fallback app-detail-icon-fallback">{{ app.icon || appName.charAt(0).toUpperCase() }}</span>
-                        </div>
-                        <div class="app-detail-info">
-                            <h1>{{ appName }}</h1>
-                            <div class="app-detail-links">
-                                <a
-                                    v-if="app.appStoreUrl"
-                                    :href="app.appStoreUrl"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    class="btn btn-primary"
-                                >
-                                    {{ getAppStoreLabel(app) }}
-                                </a>
-                                <a
-                                    v-if="app.playStoreUrl"
-                                    :href="app.playStoreUrl"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    class="btn btn-primary"
-                                >
-                                    Android
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div v-if="app.screenshots && app.screenshots.length" class="app-detail-screenshots">
-                        <h2>{{ translations[currentLang].screenshots }}</h2>
-                        <div class="screenshot-scroll">
-                            <img
-                                v-for="(shot, index) in app.screenshots"
-                                :key="shot"
-                                :src="shot"
-                                :alt="appName + ' screenshot ' + (index + 1)"
-                                class="screenshot-img"
-                                loading="lazy"
-                            />
-                        </div>
-                    </div>
-                    <p class="app-detail-description">{{ appDescription }}</p>
-                </section>
-
-                <section v-else class="app-not-found">
-                    <h1>{{ translations[currentLang].appNotFound }}</h1>
-                    <p>{{ translations[currentLang].appNotFoundMessage }}</p>
-                    <a href="./index.html" class="btn btn-primary">{{ translations[currentLang].backToApps }}</a>
-                </section>
-            </div>
-        </main>
-
-        <footer>
-            <div class="container">
-                <p>&copy; 2025 Kevin Kam. All rights reserved.</p>
-                <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
-            </div>
-        </footer>
-    </div>
-
-    <script src="./assets/js/vendor/vue.global.prod.js"></script>
-    <script src="./assets/js/apps-data.js"></script>
-    <script src="./assets/js/app-utils.js"></script>
-    <script src="./assets/js/app-detail.js"></script>
+    <p><a href="./">Kevin Kam - Apps</a> · <a href="./ko/">앱 목록</a></p>
 </body>
 </html>

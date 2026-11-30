@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seunghoon-kam.github.io/sitemap.xml

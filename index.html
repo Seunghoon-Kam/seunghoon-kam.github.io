@@ -3,98 +3,322 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kevin Kam - Apps</title>
-    <style>[v-cloak]{display:none!important}</style>
+    <title>Kevin Kam - Apps for iOS, Android and macOS</title>
+    <meta name="description" content="Apps by Kevin Kam: puzzle and party games, utilities, learning and daily-reading apps for iOS, Android and macOS.">
+    <link rel="canonical" href="https://seunghoon-kam.github.io/">
+    <link rel="alternate" hreflang="en" href="https://seunghoon-kam.github.io/">
+    <link rel="alternate" hreflang="ko" href="https://seunghoon-kam.github.io/ko/">
+    <link rel="alternate" hreflang="x-default" href="https://seunghoon-kam.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Kevin Kam">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Kevin Kam - Apps for iOS, Android and macOS">
+    <meta property="og:description" content="Apps by Kevin Kam: puzzle and party games, utilities, learning and daily-reading apps for iOS, Android and macOS.">
+    <meta property="og:url" content="https://seunghoon-kam.github.io/">
+    <meta name="twitter:card" content="summary">
     <link rel="stylesheet" href="./assets/css/style.css">
+    <script>
+    (function () {
+        var chosen;
+        try { chosen = localStorage.lang; } catch (e) {}
+        if (!chosen && (navigator.language || "").indexOf("ko") === 0) {
+            location.replace("./ko/" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://seunghoon-kam.github.io/apps/pirate-roulette/", "name": "Pirate Roulette Mobile"}, {"@type": "ListItem", "position": 2, "url": "https://seunghoon-kam.github.io/apps/arrow-escape/", "name": "Arrow Escape - Tap Away Puzzle"}, {"@type": "ListItem", "position": 3, "url": "https://seunghoon-kam.github.io/apps/spinimo/", "name": "Spinimo - Decision Wheel"}, {"@type": "ListItem", "position": 4, "url": "https://seunghoon-kam.github.io/apps/croc-roulette/", "name": "Croc Roulette - Bite of Luck"}, {"@type": "ListItem", "position": 5, "url": "https://seunghoon-kam.github.io/apps/pictogrid/", "name": "PictoGrid - Nonogram"}, {"@type": "ListItem", "position": 6, "url": "https://seunghoon-kam.github.io/apps/sudoku-heaven/", "name": "Sudoku Heaven - Daily Puzzle"}, {"@type": "ListItem", "position": 7, "url": "https://seunghoon-kam.github.io/apps/stone-grid-gomoku/", "name": "Stone Grid - Gomoku"}, {"@type": "ListItem", "position": 8, "url": "https://seunghoon-kam.github.io/apps/simpleurl/", "name": "SimpleURL"}, {"@type": "ListItem", "position": 9, "url": "https://seunghoon-kam.github.io/apps/noisesnap/", "name": "NoiseSnap - Noise Meter"}, {"@type": "ListItem", "position": 10, "url": "https://seunghoon-kam.github.io/apps/traittest/", "name": "TraitTest - Big Five, MBTI"}, {"@type": "ListItem", "position": 11, "url": "https://seunghoon-kam.github.io/apps/tarot-story/", "name": "Tarot Story"}, {"@type": "ListItem", "position": 12, "url": "https://seunghoon-kam.github.io/apps/ladder-game/", "name": "Ladder Game I Always Win"}, {"@type": "ListItem", "position": 13, "url": "https://seunghoon-kam.github.io/apps/fortune-of-today/", "name": "Fortune of Today"}, {"@type": "ListItem", "position": 14, "url": "https://seunghoon-kam.github.io/apps/lumi-bible/", "name": "Lumi Bible - AI Translated"}, {"@type": "ListItem", "position": 15, "url": "https://seunghoon-kam.github.io/apps/daily-quote-spark/", "name": "Daily Quote Spark"}, {"@type": "ListItem", "position": 16, "url": "https://seunghoon-kam.github.io/apps/proverb-of-the-day/", "name": "Proverb of the Day"}, {"@type": "ListItem", "position": 17, "url": "https://seunghoon-kam.github.io/apps/answer-key/", "name": "Answer Key - The Answer Deck"}, {"@type": "ListItem", "position": 18, "url": "https://seunghoon-kam.github.io/apps/english-pick-today/", "name": "English Pick Today"}, {"@type": "ListItem", "position": 19, "url": "https://seunghoon-kam.github.io/apps/korean-pick-today/", "name": "Korean Pick Today"}, {"@type": "ListItem", "position": 20, "url": "https://seunghoon-kam.github.io/apps/japanese-pick-today/", "name": "Japanese Pick Today"}, {"@type": "ListItem", "position": 21, "url": "https://seunghoon-kam.github.io/apps/baking-helper/", "name": "Baking Helper - Unit Converter"}, {"@type": "ListItem", "position": 22, "url": "https://seunghoon-kam.github.io/apps/simpleurl-macos/", "name": "SimpleURL - URL Shortener"}, {"@type": "ListItem", "position": 23, "url": "https://seunghoon-kam.github.io/apps/base64-studio/", "name": "Base64 Studio"}, {"@type": "ListItem", "position": 24, "url": "https://seunghoon-kam.github.io/apps/iconforgex/", "name": "IconForgeX"}]}</script>
 </head>
 <body>
-    <div id="app" v-cloak>
-        <header>
-            <div class="container">
-                <h1>Kevin Kam</h1>
-                <p class="subtitle">{{ translations[currentLang].subtitle }}</p>
-                <div class="social-links">
-                    <!-- Instagram and YouTube temporarily hidden -->
-                    <a href="https://instagram.com/icaros0226" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-link instagram" style="display: none;">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162 0 3.403 2.759 6.162 6.162 6.162 3.403 0 6.162-2.759 6.162-6.162 0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4 2.209 0 4 1.791 4 4 0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44 0 .795.645 1.44 1.441 1.44.795 0 1.44-.645 1.44-1.44 0-.795-.645-1.44-1.44-1.44z" fill="white"/>
-                        </svg>
-                    </a>
-                    <a href="https://www.youtube.com/@icaros0226" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="social-link youtube" style="display: none;">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" fill="white"/>
-                        </svg>
-                    </a>
-                    <a href="https://shkam.tistory.com/" target="_blank" rel="noopener noreferrer" aria-label="Tistory" class="social-link tistory">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="currentColor">T</text>
-                        </svg>
-                    </a>
-                </div>
+    <header>
+        <div class="container">
+            <h1>Kevin Kam</h1>
+            <p class="subtitle">Mobile App Developer</p>
+            <div class="social-links">
+                <a href="https://shkam.tistory.com/" target="_blank" rel="noopener noreferrer" aria-label="Tistory" class="social-link tistory">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="currentColor">T</text>
+                    </svg>
+                </a>
             </div>
-        </header>
+        </div>
+    </header>
 
-        <main>
-            <div class="container">
-                <section class="apps-grid">
-                    <div 
-                        v-for="app in appsData" 
-                        :key="app.slug"
-                        class="app-card clickable"
-                        @click="handleCardClick(app, $event)"
-                    >
-                        <a 
-                            :href="getAppDetailUrl(app)" 
-                            class="app-icon-link"
-                            @click.stop
-                        >
-                            <div class="app-icon">
-                                <img 
-                                    v-if="app.appIconUrl"
-                                    :src="app.appIconUrl" 
-                                    :alt="getAppName(app) + ' 아이콘'"
-                                    class="app-icon-img"
-                                    @error="handleImageError($event, app)"
-                                />
-                                <span v-else class="app-icon-fallback">{{ app.icon || getAppName(app).charAt(0).toUpperCase() }}</span>
-                            </div>
-                        </a>
-                        <h3>{{ getAppName(app) }}</h3>
-                        <p>{{ getAppDescription(app) }}</p>
-                        <div class="app-links" @click.stop>
-                            <a 
-                                v-if="app.appStoreUrl"
-                                :href="app.appStoreUrl" 
-                                target="_blank" 
-                                class="btn btn-primary"
-                            >
-                                {{ getAppStoreLabel(app) }}
-                            </a>
-                            <a 
-                                v-if="app.playStoreUrl"
-                                :href="app.playStoreUrl" 
-                                target="_blank" 
-                                class="btn btn-primary"
-                            >
-                                Android
-                            </a>
-                        </div>
+    <main>
+        <div class="container">
+            <section class="apps-grid">
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/91/ba/3a91ba73-1d69-4024-28e0-e27dfdd4ef37/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="Pirate Roulette Mobile icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🏴‍☠️" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
                     </div>
-                </section>
-            </div>
-        </main>
+                    <h2><a class="card-link" href="./apps/pirate-roulette/">Pirate Roulette Mobile</a></h2>
+                    <p>Pass the phone and pick a slot. Whose sword will make the pirate pop?</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/app/pirate-roulette-mobile/id6832254105" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Pirate Roulette Mobile iOS">iOS</a>
+<a href="https://play.google.com/store/apps/details?id=kam.app.pirateroulettemobile" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Pirate Roulette Mobile Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://play-lh.googleusercontent.com/vqUQLi3CS_aN0sqTgFhJaTxbhK8SEo6QatgdMjQwkY50FEelBY8tcPYcair8TiuZpHxSI2XnpcXN6Ffqhjz4dMg=w512-h512" alt="Arrow Escape - Tap Away Puzzle icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="➡️" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/arrow-escape/">Arrow Escape - Tap Away Puzzle</a></h2>
+                    <p>Tap arrows in order, clear the board, and solve relaxing logic puzzles.</p>
+                    <div class="app-links">
+                        <a href="https://play.google.com/store/apps/details?id=kam.app.arrowpaths" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Arrow Escape - Tap Away Puzzle Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/b9/d3/69b9d36f-0a8a-0b49-ef77-2a9861f0a686/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="Spinimo - Decision Wheel icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🎡" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/spinimo/">Spinimo - Decision Wheel</a></h2>
+                    <p>Random picker for names, meals, and teams. Add options, spin the wheel, and get a fair random result—offline, no account needed.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/us/app/spinimo-decision-wheel/id6815508118" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Spinimo - Decision Wheel iOS">iOS</a>
+<a href="https://play.google.com/store/apps/details?id=kam.app.spinimo" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Spinimo - Decision Wheel Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/ba/4f/f7ba4ff0-3156-dd6d-72fb-5d4e15966060/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="Croc Roulette - Bite of Luck icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🐊" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/croc-roulette/">Croc Roulette - Bite of Luck</a></h2>
+                    <p>A quick party game for two or more players. Take turns pressing the crocodile&#x27;s teeth—pick the wrong one and get chomped.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/us/app/croc-roulette-bite-of-luck/id6808446645" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Croc Roulette - Bite of Luck iOS">iOS</a>
+<a href="https://play.google.com/store/apps/details?id=kam.app.crocroulette" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Croc Roulette - Bite of Luck Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/f8/e7/3af8e737-e6dc-784f-bfff-f63851de8ad5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="PictoGrid - Nonogram icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🧩" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/pictogrid/">PictoGrid - Nonogram</a></h2>
+                    <p>A clean, relaxing nonogram (picross) game. Fill squares by number clues and reveal hidden pixel pictures at your own pace.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/us/app/pictogrid-nonogram/id6785960360" target="_blank" rel="noopener" class="btn btn-primary" aria-label="PictoGrid - Nonogram iOS">iOS</a>
+<a href="https://play.google.com/store/apps/details?id=kam.app.pictogrid" target="_blank" rel="noopener" class="btn btn-primary" aria-label="PictoGrid - Nonogram Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/a8/fe/94a8fece-de03-f2f7-52ef-1b54da2f24ea/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg" alt="Sudoku Heaven - Daily Puzzle icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🔢" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/sudoku-heaven/">Sudoku Heaven - Daily Puzzle</a></h2>
+                    <p>A clean, focused classic Sudoku app for relaxing daily play. Choose from Easy to Master and enjoy logical puzzles at your own pace.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/app/sudoku-heaven-daily-puzzle/id6770051890" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Sudoku Heaven - Daily Puzzle iOS">iOS</a>
+<a href="https://play.google.com/store/apps/details?id=kam.app.sudokuheaven" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Sudoku Heaven - Daily Puzzle Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/75/ee/ed75ee34-e744-6770-c6af-f9673a76f23a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="Stone Grid - Gomoku icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="⚫️" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/stone-grid-gomoku/">Stone Grid - Gomoku</a></h2>
+                    <p>A clean Gomoku board game with AI, blind mode, and local 2-player play on 15x15 and 19x19 boards.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/app/stone-grid-gomoku/id6772341849" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Stone Grid - Gomoku iOS">iOS</a>
+<a href="https://play.google.com/store/apps/details?id=kam.app.stonegrid.gomoku" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Stone Grid - Gomoku Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/91/06/b89106d5-701a-1809-c7f7-ca914f7b6e0c/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/512x512bb.jpg" alt="SimpleURL icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🔗" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/simpleurl/">SimpleURL</a></h2>
+                    <p>An iOS app to shorten long URLs and share them easily.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/us/app/simpleurl/id492165840" target="_blank" rel="noopener" class="btn btn-primary" aria-label="SimpleURL iOS">iOS</a>
+<a href="https://play.google.com/store/apps/details?id=kam.app.simpleurl" target="_blank" rel="noopener" class="btn btn-primary" aria-label="SimpleURL Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/02/67/a002679c-734b-d2ee-105f-dfc7fde751e1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="NoiseSnap - Noise Meter icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🔊" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/noisesnap/">NoiseSnap - Noise Meter</a></h2>
+                    <p>Estimate ambient noise from your device mic. Live dB readings stay on device—for reference only, not a certified meter.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/us/app/noisesnap-noise-meter/id6761031366" target="_blank" rel="noopener" class="btn btn-primary" aria-label="NoiseSnap - Noise Meter iOS">iOS</a>
+<a href="https://play.google.com/store/apps/details?id=kam.app.noisesnap" target="_blank" rel="noopener" class="btn btn-primary" aria-label="NoiseSnap - Noise Meter Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/b0/6b/33b06b1b-e7fc-f459-58df-3146cfb8d180/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="TraitTest - Big Five, MBTI icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🧠" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/traittest/">TraitTest - Big Five, MBTI</a></h2>
+                    <p>Personality test based on the Big Five model. Choose 50 or 100 questions, get clear trait breakdown and optional MBTI-style type, with visual charts and shareable result image with QR code. For self-understanding and entertainment only.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/us/app/traittest-big-five-mbti/id6758102524" target="_blank" rel="noopener" class="btn btn-primary" aria-label="TraitTest - Big Five, MBTI iOS">iOS</a>
+<a href="https://play.google.com/store/apps/details?id=kam.app.traittest" target="_blank" rel="noopener" class="btn btn-primary" aria-label="TraitTest - Big Five, MBTI Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/0e/48/600e4833-5a45-0635-bf4a-481ee7c6e7b3/Placeholder.mill/400x400bb.webp" alt="Tarot Story icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🃏" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/tarot-story/">Tarot Story</a></h2>
+                    <p>An app to check your fortune with tarot cards.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/app/%ED%83%80%EB%A1%9C-%EC%9D%B4%EC%95%BC%EA%B8%B0/id491889640" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Tarot Story iOS">iOS</a>
+<a href="https://play.google.com/store/apps/details?id=kam.app.tarotstory" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Tarot Story Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/a7/50/0ea75019-8896-b642-df57-adf0db8ca811/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg" alt="Ladder Game I Always Win icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🪜" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/ladder-game/">Ladder Game I Always Win</a></h2>
+                    <p>A casual ladder game—draw the ladder, play for fun, and use a simple trick so you can always end up the winner.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/app/ladder-game-i-always-win/id603396325" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Ladder Game I Always Win iOS">iOS</a>
+<a href="https://play.google.com/store/apps/details?id=kam.app.laddergame" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Ladder Game I Always Win Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/1f/25/6a1f259a-9350-ffbf-6a8c-045f625c6e4f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="Fortune of Today icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🔮" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/fortune-of-today/">Fortune of Today</a></h2>
+                    <p>Check your daily fortune from your birthday. See daily, love, money, and caution fortunes plus age, zodiac, star sign, and more.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/app/fortune-of-today/id483993492" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Fortune of Today iOS">iOS</a>
+<a href="https://play.google.com/store/apps/details?id=kam.app.fortuneoftoday" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Fortune of Today Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/dc/a1/55dca14a-7c7b-5599-5413-45110f3e5a90/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg" alt="Lumi Bible - AI Translated icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="📖" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/lumi-bible/">Lumi Bible - AI Translated</a></h2>
+                    <p>A modern Bible app with AI-powered translation and audio features. Read, listen, search fast, bookmark verses, and enjoy a clean reading experience.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/app/lumi-bible-ai-translated/id6760752631" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Lumi Bible - AI Translated iOS">iOS</a>
+<a href="https://play.google.com/store/apps/details?id=kam.app.lumibible" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Lumi Bible - AI Translated Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/e7/32/6de73255-5918-d5d7-7a21-15a7629b0d6c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg" alt="Daily Quote Spark icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="💫" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/daily-quote-spark/">Daily Quote Spark</a></h2>
+                    <p>An app that provides inspiring quotes and sayings every day.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/app/daily-quote-spark/id6755220071" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Daily Quote Spark iOS">iOS</a>
+<a href="https://play.google.com/store/apps/details?id=com.dailyquotespark" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Daily Quote Spark Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/69/ca/9b69cae9-6fde-f160-1669-2e3a95d4b92d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="Proverb of the Day icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="📜" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/proverb-of-the-day/">Proverb of the Day</a></h2>
+                    <p>Start your day with a proverb. Get a daily proverb notification and learn its meaning with a short explanation and an optional quiz.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/app/proverb-of-the-day/id6758769834" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Proverb of the Day iOS">iOS</a>
+<a href="https://play.google.com/store/apps/details?id=kam.app.proverboftheday" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Proverb of the Day Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://play-lh.googleusercontent.com/BO0KQ4YDk4hIuE298E7s0HOEnw9d3uH3rCRVRNAZwGzTFDpHWk0AIkpTsgVZbfp7qgIVu88uXDybHdPxEmG2=w512-h512" alt="Answer Key - The Answer Deck icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🃏" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/answer-key/">Answer Key - The Answer Deck</a></h2>
+                    <p>An intuitive answer-based card app. Draw a single card and get clear guidance—no complex readings, just simple insight when you need it.</p>
+                    <div class="app-links">
+                        <a href="https://play.google.com/store/apps/details?id=kam.app.answerkey" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Answer Key - The Answer Deck Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/d1/ea/3ad1eaf9-acbc-11b1-2279-b704055fcbd6/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg" alt="English Pick Today icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="📚" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/english-pick-today/">English Pick Today</a></h2>
+                    <p>A learning app to study English expressions every day.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/app/english-pick-today/id6755547375" target="_blank" rel="noopener" class="btn btn-primary" aria-label="English Pick Today iOS">iOS</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/ef/84/5def8454-0ea3-2e7f-b662-5bb9d87eb1ed/Placeholder.mill/400x400bb.webp" alt="Korean Pick Today icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🇰🇷" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/korean-pick-today/">Korean Pick Today</a></h2>
+                    <p>A simple Korean vocabulary learning app that helps you learn one Korean word each day.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/us/app/korean-pick-today/id6757179905" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Korean Pick Today iOS">iOS</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/a8/90/16a890bb-7067-8284-4f01-4d8c12497340/Placeholder.mill/400x400bb.webp" alt="Japanese Pick Today icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🇯🇵" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/japanese-pick-today/">Japanese Pick Today</a></h2>
+                    <p>A learning app to study Japanese expressions every day.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/us/app/japanese-pick-today/id6756307057" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Japanese Pick Today iOS">iOS</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://play-lh.googleusercontent.com/MBVPV9lzTujRooEUZTjgH2xrkFJY6Y0lQUIjblRmfa2hboXWVtM8OgfsPvcUM2GmJa5p13MZ5h40Qz1AVEfznw=w512-h512" alt="Baking Helper - Unit Converter icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🍰" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/baking-helper/">Baking Helper - Unit Converter</a></h2>
+                    <p>Convert baking ingredients between cups and grams, save amounts to recipes, and use a kitchen timer.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/app/baking-helper-lite/id518923971" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Baking Helper - Unit Converter iOS">iOS</a>
+<a href="https://play.google.com/store/apps/details?id=kam.app.baking_helper_flutter" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Baking Helper - Unit Converter Android">Android</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/e2/98/bde298b6-8c99-7e79-f74a-c9b41c7add17/AppIcon-0-0-85-220-0-0-5-0-2x.png/512x512bb.png" alt="SimpleURL - URL Shortener icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🔗" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/simpleurl-macos/">SimpleURL - URL Shortener</a></h2>
+                    <p>A macOS app for URL shortening and QR code generation.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/us/app/simpleurl-url-shortener/id1521381018" target="_blank" rel="noopener" class="btn btn-primary" aria-label="SimpleURL - URL Shortener macOS">macOS</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/65/2e/13652e71-4d3e-ed3b-4c63-be428ae61a02/Placeholder.mill/400x400bb.webp" alt="Base64 Studio icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🔧" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/base64-studio/">Base64 Studio</a></h2>
+                    <p>A macOS app for Base64 encoding and decoding.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/us/app/base64-studio/id6749406098" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Base64 Studio macOS">macOS</a>
+                    </div>
+                </div>
+                <div class="app-card clickable">
+                    <div class="app-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/3e/ef/bd3eef79-7fc7-eddc-df16-d7c002ff0a16/Placeholder.mill/400x400bb.webp" alt="IconForgeX icon" class="app-icon-img" width="80" height="80" referrerpolicy="no-referrer" data-icon="🎨" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;" loading="lazy">
+                    </div>
+                    <h2><a class="card-link" href="./apps/iconforgex/">IconForgeX</a></h2>
+                    <p>A macOS app to generate app icons for iOS, iPadOS, watchOS, macOS, and Android.</p>
+                    <div class="app-links">
+                        <a href="https://apps.apple.com/us/app/iconforgex/id6756529649" target="_blank" rel="noopener" class="btn btn-primary" aria-label="IconForgeX macOS">macOS</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
 
-        <footer>
-            <div class="container">
-                <p>&copy; 2025 Kevin Kam. All rights reserved.</p>
-                <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
-            </div>
-        </footer>
-    </div>
-
-    <script src="./assets/js/vendor/vue.global.prod.js"></script>
-    <script src="./assets/js/apps-data.js"></script>
-    <script src="./assets/js/app-utils.js"></script>
-    <script src="./assets/js/main.js"></script>
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
+            <p class="contact"><a href="./ko/" lang="ko" hreflang="ko" onclick="try{localStorage.lang='ko'}catch(e){}">한국어</a></p>
+        </div>
+    </footer>
+    <script>
+    // Opened from disk, a folder link would show a file list instead of the page.
+    if (location.protocol === "file:") {
+        document.querySelectorAll('a[href$="/"]:not([href^="http"])').forEach(function (a) {
+            a.setAttribute("href", a.getAttribute("href") + "index.html");
+        });
+    }
+    </script>
 </body>
 </html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stone Grid - Free Gomoku Game with AI</title>
+    <meta name="description" content="Play Gomoku against AI or a friend on one device. 15x15 and 19x19 boards, difficulty levels and blind mode.">
+    <link rel="canonical" href="https://seunghoon-kam.github.io/apps/stone-grid-gomoku/">
+    <link rel="alternate" hreflang="en" href="https://seunghoon-kam.github.io/apps/stone-grid-gomoku/">
+    <link rel="alternate" hreflang="ko" href="https://seunghoon-kam.github.io/ko/apps/stone-grid-gomoku/">
+    <link rel="alternate" hreflang="x-default" href="https://seunghoon-kam.github.io/apps/stone-grid-gomoku/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Kevin Kam">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Stone Grid - Free Gomoku Game with AI">
+    <meta property="og:description" content="Play Gomoku against AI or a friend on one device. 15x15 and 19x19 boards, difficulty levels and blind mode.">
+    <meta property="og:url" content="https://seunghoon-kam.github.io/apps/stone-grid-gomoku/">
+    <meta name="twitter:card" content="summary">
+    <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/75/ee/ed75ee34-e744-6770-c6af-f9673a76f23a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg">
+    <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/75/ee/ed75ee34-e744-6770-c6af-f9673a76f23a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <script>
+    (function () {
+        var chosen;
+        try { chosen = localStorage.lang; } catch (e) {}
+        if (!chosen && (navigator.language || "").indexOf("ko") === 0) {
+            location.replace("../../ko/apps/stone-grid-gomoku/" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Stone Grid - Gomoku", "description": "Play Gomoku against AI or a friend on one device. 15x15 and 19x19 boards, difficulty levels and blind mode.", "inLanguage": "en", "url": "https://seunghoon-kam.github.io/apps/stone-grid-gomoku/", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/75/ee/ed75ee34-e744-6770-c6af-f9673a76f23a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg", "operatingSystem": "iOS, Android", "applicationCategory": "GameApplication", "screenshot": ["https://seunghoon-kam.github.io/assets/images/screenshots/stone-grid-gomoku/01.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/stone-grid-gomoku/02.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/stone-grid-gomoku/03.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/stone-grid-gomoku/04.jpg"], "installUrl": ["https://apps.apple.com/app/stone-grid-gomoku/id6772341849", "https://play.google.com/store/apps/details?id=kam.app.stonegrid.gomoku"], "author": {"@type": "Person", "name": "Kevin Kam"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</head>
+<body>
+    <header class="detail-header">
+        <div class="container">
+            <a href="../../" class="back-link">&larr; Back to Apps</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <article class="app-detail">
+                <div class="app-detail-header">
+                    <div class="app-detail-icon">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/75/ee/ed75ee34-e744-6770-c6af-f9673a76f23a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="Stone Grid - Gomoku icon" class="app-detail-icon-img" width="120" height="120" referrerpolicy="no-referrer" data-icon="⚫️" onerror="this.outerHTML=&#x27;&lt;span class=app-icon-fallback&gt;&#x27;+this.dataset.icon+&#x27;&lt;/span&gt;&#x27;">
+                    </div>
+                    <div class="app-detail-info">
+                        <h1>Stone Grid - Gomoku</h1>
+                        <div class="app-detail-links">
+                            <a href="https://apps.apple.com/app/stone-grid-gomoku/id6772341849" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Stone Grid - Gomoku iOS">iOS</a>
+<a href="https://play.google.com/store/apps/details?id=kam.app.stonegrid.gomoku" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Stone Grid - Gomoku Android">Android</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="app-detail-screenshots">
+                    <h2>Screenshots</h2>
+                    <div class="screenshot-scroll">
+                        <img src="../../assets/images/screenshots/stone-grid-gomoku/01.jpg" alt="Stone Grid - Gomoku screenshot 1" class="screenshot-img" width="600" height="1300"><img src="../../assets/images/screenshots/stone-grid-gomoku/02.jpg" alt="Stone Grid - Gomoku screenshot 2" class="screenshot-img" width="600" height="1300"><img src="../../assets/images/screenshots/stone-grid-gomoku/03.jpg" alt="Stone Grid - Gomoku screenshot 3" class="screenshot-img" width="600" height="1300" loading="lazy"><img src="../../assets/images/screenshots/stone-grid-gomoku/04.jpg" alt="Stone Grid - Gomoku screenshot 4" class="screenshot-img" width="600" height="1300" loading="lazy">
+                    </div>
+                </div>
+                <p class="app-detail-description">Stone Grid - Gomoku is a clean and focused Gomoku board game.
+
+Play on both 15x15 and 19x19 boards and connect exactly five stones in a row horizontally, vertically, or diagonally before your opponent.
+
+Challenge the AI, play with a friend on the same device, and enjoy a classic strategy board game experience designed for both casual and competitive players.
+
+Features
+
+* Play against AI — choose difficulty before each match
+* Beginner mode — highlights must-block positions to avoid losing
+* Multiple AI difficulty levels
+* Local 2-player mode on one device
+* 15x15 and 19x19 boards
+* Blind mode with glass stones (last move stays visible)
+* Zoom in/out support
+* Undo and restart controls
+* Hint support
+* Winning line highlight
+* Sound and haptic feedback
+* Supported languages: English
+* Optional one-time purchase to remove banner ads</p>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
+            <p class="contact"><a href="../../ko/apps/stone-grid-gomoku/" lang="ko" hreflang="ko" onclick="try{localStorage.lang='ko'}catch(e){}">한국어</a></p>
+        </div>
+    </footer>
+    <script>
+    // Opened from disk, a folder link would show a file list instead of the page.
+    if (location.protocol === "file:") {
+        document.querySelectorAll('a[href$="/"]:not([href^="http"])').forEach(function (a) {
+            a.setAttribute("href", a.getAttribute("href") + "index.html");
+        });
+    }
+    </script>
+</body>
+</html>

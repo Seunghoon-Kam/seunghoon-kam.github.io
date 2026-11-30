@@ -1,0 +1,292 @@
+{
+  "pirate-roulette": {
+    "ko": {
+      "title": "해적 룰렛 게임 무료 - 복불복 파티 게임 앱",
+      "description": "휴대폰 하나로 돌려 가며 즐기는 해적 룰렛. 칼을 꽂다가 해적이 튀어 오르면 끝! 15·24·30칸을 고를 수 있는 복불복 벌칙 게임."
+    },
+    "en": {
+      "title": "Pirate Roulette - Pass-and-Play Party Game",
+      "description": "Pass the phone, slide in a sword and see who makes the pirate pop. Play with 15, 24 or 30 slots."
+    },
+    "category": "GameApplication",
+    "free": true
+  },
+  "arrow-escape": {
+    "ko": {
+      "title": "화살 탈출 퍼즐 게임 - Arrow Escape",
+      "description": "화살표를 올바른 순서로 눌러 보드를 비우는 두뇌 퍼즐. 다양한 난이도의 스테이지와 힌트를 제공합니다."
+    },
+    "en": {
+      "title": "Arrow Escape - Tap Away Logic Puzzle Game",
+      "description": "Tap arrows in the right order to clear the board. A relaxing logic puzzle with several difficulty levels and hints."
+    },
+    "category": "GameApplication",
+    "free": false
+  },
+  "spinimo": {
+    "ko": {
+      "title": "돌림판 앱 무료 - 랜덤 룰렛 돌리기 Spinimo",
+      "description": "메뉴, 순서, 팀을 정할 때 쓰는 랜덤 돌림판. 모든 항목이 같은 확률로 뽑히며 계정 없이 오프라인에서도 사용할 수 있습니다."
+    },
+    "en": {
+      "title": "Spinimo - Free Decision Wheel & Random Picker",
+      "description": "Add options, spin the wheel and get a fair random result for meals, chores, turns and teams. Works offline, no account."
+    },
+    "category": "UtilitiesApplication",
+    "free": true
+  },
+  "croc-roulette": {
+    "ko": {
+      "title": "악어 이빨 게임 무료 - 악어 룰렛 복불복 앱",
+      "description": "차례로 악어 이빨을 누르다 잘못 고르면 물려요. 두 명 이상이 즐기는 복불복 벌칙 파티 게임."
+    },
+    "en": {
+      "title": "Croc Roulette - Crocodile Teeth Party Game",
+      "description": "Take turns pressing the crocodile's teeth. Pick the wrong one and get chomped. A quick party game for two or more."
+    },
+    "category": "GameApplication",
+    "free": true
+  },
+  "pictogrid": {
+    "ko": {
+      "title": "네모네모로직 무료 게임 - 픽토그리드 노노그램",
+      "description": "숫자 힌트로 칸을 채워 그림을 완성하는 네모네모로직(노노그램, 피크로스) 무료 앱. 초급·보통·어려움 단계, 힌트, 실행 취소 지원."
+    },
+    "en": {
+      "title": "PictoGrid - Free Nonogram (Picross) Puzzle Game",
+      "description": "A free nonogram (picross) game. Follow number clues to reveal pixel pictures, with Beginner, Normal and Hard stages."
+    },
+    "category": "GameApplication",
+    "free": true
+  },
+  "sudoku-heaven": {
+    "ko": {
+      "title": "스도쿠 무료 게임 앱 - 스도쿠 헤븐",
+      "description": "쉬움부터 마스터까지 즐기는 클래식 스도쿠. 데일리 챌린지, 스테이지 모드, 메모, 힌트를 지원하는 무료 앱."
+    },
+    "en": {
+      "title": "Sudoku Heaven - Free Daily Sudoku Puzzle",
+      "description": "Classic Sudoku from Easy to Master with Daily Challenge, Stage Mode, notes, hints, undo and redo."
+    },
+    "category": "GameApplication",
+    "free": true
+  },
+  "stone-grid-gomoku": {
+    "ko": {
+      "title": "오목 게임 무료 - AI 대전·2인용 스톤 그리드",
+      "description": "AI 대전과 2인 플레이를 지원하는 무료 오목 앱. 15x15·19x19 오목판, 난이도 선택, 블라인드 모드."
+    },
+    "en": {
+      "title": "Stone Grid - Free Gomoku Game with AI",
+      "description": "Play Gomoku against AI or a friend on one device. 15x15 and 19x19 boards, difficulty levels and blind mode."
+    },
+    "category": "GameApplication",
+    "free": true
+  },
+  "simpleurl": {
+    "ko": {
+      "title": "URL 단축 앱 무료 - 짧은 링크·QR 코드 SimpleURL",
+      "description": "긴 링크를 짧게 줄이고 QR 코드까지 만드는 무료 URL 단축 앱. Bitly, TinyURL, is.gd 등 지원, 회원가입 불필요."
+    },
+    "en": {
+      "title": "SimpleURL - Free URL Shortener & QR Code App",
+      "description": "Shorten long links with Bitly, TinyURL, is.gd and more, and create QR codes. No sign-up required."
+    },
+    "category": "UtilitiesApplication",
+    "free": true
+  },
+  "noisesnap": {
+    "ko": {
+      "title": "소음 측정 앱 무료 - 데시벨 측정기 노이즈 스냅",
+      "description": "휴대폰 마이크로 주변 소음(데시벨)을 추정하는 무료 소음 측정 앱. 측정 데이터는 기기에만 남습니다. 참고용이며 인증 소음계가 아닙니다."
+    },
+    "en": {
+      "title": "NoiseSnap - Free Noise Meter (Decibel) App",
+      "description": "Estimate ambient noise in dB with your device mic. Data stays on device. For reference only, not a certified meter."
+    },
+    "category": "UtilitiesApplication",
+    "free": true
+  },
+  "traittest": {
+    "ko": {
+      "title": "성격 테스트 무료 - 빅파이브·MBTI 스타일 검사",
+      "description": "빅파이브 모델 기반 무료 성격 테스트. 50문항·100문항 선택, MBTI 스타일 유형, 차트와 결과 이미지 공유. 자기이해·오락 목적입니다."
+    },
+    "en": {
+      "title": "TraitTest - Free Big Five Personality Test",
+      "description": "A Big Five based personality test with 50 or 100 questions and an MBTI-style type. For self-understanding and entertainment."
+    },
+    "category": "LifestyleApplication",
+    "free": true
+  },
+  "tarot-story": {
+    "ko": {
+      "title": "무료 타로 앱 - 타로 카드 운세 타로 이야기",
+      "description": "카드를 골라 과거·현재·미래를 확인하는 타로 카드 운세 앱. 78장의 타로 카드 해석을 만나 보세요."
+    },
+    "en": {
+      "title": "Tarot Story - Free Tarot Card Reading App",
+      "description": "Choose your cards and read about your past, present and future with the 78-card tarot deck."
+    },
+    "category": "EntertainmentApplication",
+    "free": true
+  },
+  "ladder-game": {
+    "ko": {
+      "title": "사다리 타기 게임 앱 - 나만 이기는 사다리",
+      "description": "결과를 몰래 미리 정할 수 있는 사다리 타기 게임. 설정하지 않으면 일반 사다리처럼 랜덤으로 진행됩니다."
+    },
+    "en": {
+      "title": "Ladder Game I Always Win - Ghost Leg App",
+      "description": "A ladder (Amidakuji) game where you can secretly set the result in advance, or leave it random."
+    },
+    "category": "GameApplication",
+    "free": true
+  },
+  "fortune-of-today": {
+    "ko": {
+      "title": "오늘의 운세 무료 앱 - 띠·별자리·생년월일 운세",
+      "description": "양력·음력 생년월일로 보는 오늘의 운세. 당일·연애·재물·주의 운세와 띠, 별자리, 탄생석까지 한눈에."
+    },
+    "en": {
+      "title": "Fortune of Today - Free Daily Fortune App",
+      "description": "Daily, love, money and caution fortunes from your solar or lunar birthday, plus zodiac, star sign and birthstone."
+    },
+    "category": "EntertainmentApplication",
+    "free": true
+  },
+  "lumi-bible": {
+    "ko": {
+      "title": "무료 성경 앱 - 듣는 성경, AI 번역 루미 바이블",
+      "description": "AI 번역과 오디오 기능을 제공하는 성경 앱. 읽기와 듣기, 빠른 검색, 북마크를 지원합니다."
+    },
+    "en": {
+      "title": "Lumi Bible - AI Translated Audio Bible App",
+      "description": "Read and listen to an AI-translated Bible with fast search, bookmarks and a clean reading view."
+    },
+    "category": "BookApplication",
+    "free": true
+  },
+  "daily-quote-spark": {
+    "ko": {
+      "title": "명언 앱 무료 - 오늘의 한줄명언 위젯",
+      "description": "매일 새로운 명언 한 줄. 홈 화면·잠금 화면 위젯과 간편한 공유를 지원하는 무료 명언 앱."
+    },
+    "en": {
+      "title": "Daily Quote Spark - Daily Quotes Widget App",
+      "description": "A new inspirational quote every day, with Home and Lock Screen widgets and easy sharing."
+    },
+    "category": "LifestyleApplication",
+    "free": true
+  },
+  "proverb-of-the-day": {
+    "ko": {
+      "title": "속담 앱 무료 - 오늘의 속담과 속담 퀴즈",
+      "description": "하루 한 개의 속담과 쉬운 뜻풀이, 알림, 북마크, 선택형 퀴즈로 배우는 속담 앱."
+    },
+    "en": {
+      "title": "Proverb of the Day - Daily Proverbs & Quiz",
+      "description": "One proverb a day with a short explanation, reminders, bookmarks and optional quizzes."
+    },
+    "category": "EducationalApplication",
+    "free": true
+  },
+  "answer-key": {
+    "ko": {
+      "title": "해결의 카드 - 고민될 때 뽑는 답 카드 앱",
+      "description": "망설여질 때 카드 한 장을 뽑아 간결한 메시지를 확인하는 답 카드 앱, Answer Key."
+    },
+    "en": {
+      "title": "Answer Key - Draw a Card for Simple Guidance",
+      "description": "Draw a single card for clear, simple guidance when you are unsure. No complex readings."
+    },
+    "category": "EntertainmentApplication",
+    "free": false
+  },
+  "english-pick-today": {
+    "ko": {
+      "title": "영어 단어 앱 무료 - 하루 한 단어 오늘의 영어픽",
+      "description": "매일 영어 단어 하나의 뜻·발음·예문을 익히는 앱. 발음 음성, 북마크, 깜빡이 학습을 지원합니다."
+    },
+    "en": {
+      "title": "English Pick Today - One English Word a Day",
+      "description": "Learn one English word a day with audio pronunciation, bookmarks and blink-style review."
+    },
+    "category": "EducationalApplication",
+    "free": true
+  },
+  "korean-pick-today": {
+    "ko": {
+      "title": "한국어 단어 학습 앱 - Korean Pick Today",
+      "description": "매일 한국어 단어 하나의 뜻·발음·쓰임을 익히는 학습 앱. 발음 음성과 북마크를 지원합니다.",
+      "body": "Korean Pick Today는 매일 한국어 단어 하나를 배우는 간단한 어휘 학습 앱입니다.\n\n하루 한 단어에 집중해 뜻과 발음, 쓰임을 쉽게 익혀 보세요.\n\n주요 기능\n• 매일 새로운 한국어 단어\n• 발음 음성 지원\n• 북마크로 나중에 복습\n• 단어를 먼저 보여 주고 뜻을 나중에 보여 주는 깜빡이 학습"
+    },
+    "en": {
+      "title": "Korean Pick Today - Learn One Korean Word a Day",
+      "description": "Learn one Korean word a day with audio pronunciation, bookmarks and blink-style review."
+    },
+    "category": "EducationalApplication",
+    "free": true
+  },
+  "japanese-pick-today": {
+    "ko": {
+      "title": "일본어 단어 앱 무료 - 오늘의 일본어픽",
+      "description": "하루 한 개의 일본어 단어를 예문과 함께 배우는 앱. 북마크로 복습할 수 있습니다."
+    },
+    "en": {
+      "title": "Japanese Pick Today - Learn One Japanese Word a Day",
+      "description": "One Japanese word a day with easy sample sentences and bookmarks, for beginners and intermediate learners."
+    },
+    "category": "EducationalApplication",
+    "free": true
+  },
+  "baking-helper": {
+    "ko": {
+      "title": "베이킹 계량 환산 앱 - 컵 그램 변환 베이킹 도우미",
+      "description": "밀가루·설탕·버터를 컵↔그램으로 환산하고 레시피에 저장하세요. 쿠킹 타이머까지 있는 베이킹 앱."
+    },
+    "en": {
+      "title": "Baking Helper - Cups to Grams Converter App",
+      "description": "Convert baking ingredients between cups, grams and ounces, save them to recipes and use a kitchen timer."
+    },
+    "category": "UtilitiesApplication",
+    "free": true
+  },
+  "simpleurl-macos": {
+    "ko": {
+      "title": "맥 URL 단축기 - QR 코드 생성 SimpleURL for Mac",
+      "description": "클릭 한 번으로 URL을 단축하고 QR 코드를 만드는 macOS 앱. 광고와 회원가입이 없습니다."
+    },
+    "en": {
+      "title": "SimpleURL for Mac - URL Shortener & QR Codes",
+      "description": "Shorten URLs in one click and create QR codes on macOS. No ads, no tracking, no sign-up."
+    },
+    "category": "UtilitiesApplication",
+    "free": true
+  },
+  "base64-studio": {
+    "ko": {
+      "title": "맥 Base64 인코딩·디코딩 앱 - Base64 Studio",
+      "description": "텍스트·파일·이미지를 Base64, Hex로 변환하는 macOS 앱. 드래그 앤 드롭과 URL-safe 변환을 지원합니다.",
+      "body": "Base64 Studio는 개발자와 디자이너를 위한 인코딩·디코딩 도구입니다. 텍스트, 파일, 이미지를 다양한 형식으로 변환할 수 있습니다.\n\n모든 기능은 무료이며 제한이 없습니다. 인앱 결제는 개발자 후원용입니다.\n\n주요 기능\n• Base64 / URL-safe Base64 인코딩·디코딩\n• Hex, UTF-8/ASCII 변환\n• 파일·이미지 Base64 변환, 드래그 앤 드롭\n• 파일 형식 자동 감지와 이미지 미리보기\n• 실시간 변환 결과, 원클릭 복사, 파일 저장"
+    },
+    "en": {
+      "title": "Base64 Studio - Base64 Encoder & Decoder for Mac",
+      "description": "Encode and decode text, files and images as Base64 or Hex on macOS, with drag and drop and URL-safe mode."
+    },
+    "category": "DeveloperApplication",
+    "free": true
+  },
+  "iconforgex": {
+    "ko": {
+      "title": "맥 앱 아이콘 생성기 - IconForgeX",
+      "description": "이미지 한 장으로 iOS, iPadOS, watchOS, macOS, Android 앱 아이콘을 만드는 macOS 앱."
+    },
+    "en": {
+      "title": "IconForgeX - App Icon Generator for Mac",
+      "description": "Generate iOS, iPadOS, watchOS, macOS and Android app icons from a single image."
+    },
+    "category": "DeveloperApplication",
+    "free": true
+  }
+}
