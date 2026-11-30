@@ -24,12 +24,12 @@ T = {
            "shot": "screenshot", "icon": "icon",
            "home_title": "Kevin Kam - Apps for iOS, Android and macOS",
            "home_desc": "Apps by Kevin Kam: puzzle and party games, utilities, learning and daily-reading apps for iOS, Android and macOS.",
-           "locale": "en_US", "other": "한국어"},
+           "locale": "en_US", "faq": "FAQ", "other": "한국어"},
     "ko": {"subtitle": "모바일 앱 개발자", "back": "앱 목록으로", "shots": "스크린샷",
            "shot": "스크린샷", "icon": "아이콘",
            "home_title": "Kevin Kam 앱 모음 - 퍼즐 게임·유틸리티·학습 앱",
            "home_desc": "네모네모로직, 스도쿠, 오목, 소음 측정기, 돌림판 등 Kevin Kam이 만든 iOS·Android·macOS 앱 모음.",
-           "locale": "ko_KR", "other": "English"},
+           "locale": "ko_KR", "faq": "자주 묻는 질문", "other": "English"},
 }
 
 
@@ -215,6 +215,19 @@ def app_page(app, meta, lang):
                     </div>
                 </div>''' if shots else ""
 
+    guide_html = ""
+    if m.get("guide"):
+        g = m["guide"]
+        steps = "".join(f"<li>{e(step)}</li>" for step in g["steps"])
+        faq = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in g["faq"])
+        guide_html = f'''
+                <section class="app-guide">
+                    <h2>{e(g["howto"])}</h2>
+                    <ol>{steps}</ol>
+                    <h2>{t["faq"]}</h2>
+                    {faq}
+                </section>'''
+
     header = f'''<header class="detail-header">
         <div class="container">
             <a href="{home_path(lang)}" class="back-link">&larr; {t["back"]}</a>
@@ -232,7 +245,7 @@ def app_page(app, meta, lang):
                         </div>
                     </div>
                 </div>{shots_html}
-                <p class="app-detail-description">{e(description)}</p>
+                <p class="app-detail-description">{e(description)}</p>{guide_html}
             </article>'''
 
     jsonld = {

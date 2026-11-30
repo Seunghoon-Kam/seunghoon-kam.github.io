@@ -50,11 +50,65 @@
   "pictogrid": {
     "ko": {
       "title": "네모네모로직 무료 게임 - 픽토그리드 노노그램",
-      "description": "숫자 힌트로 칸을 채워 그림을 완성하는 네모네모로직(노노그램, 피크로스) 무료 앱. 초급·보통·어려움 단계, 힌트, 실행 취소 지원."
+      "description": "숫자 힌트로 칸을 채워 그림을 완성하는 네모네모로직(노노그램, 피크로스) 무료 앱. 초급·보통·어려움 단계, 힌트, 실행 취소 지원.",
+      "guide": {
+        "howto": "네모네모로직 푸는 법",
+        "steps": [
+          "행 왼쪽과 열 위의 숫자는 연속해서 칠해야 하는 칸 수입니다.",
+          "숫자가 여러 개면 적힌 순서대로 칠하고, 묶음 사이는 최소 한 칸 비웁니다.",
+          "줄 길이에 가까운 큰 숫자부터 살펴보세요. 10칸 줄의 힌트가 7이면 어디에 놓아도 4~7번째 칸은 반드시 칠해집니다.",
+          "행에서 알아낸 칸을 단서로 열을 확인하고, 다시 행으로 돌아오며 반복합니다."
+        ],
+        "faq": [
+          [
+            "네모네모로직, 노노그램, 피크로스는 다른 게임인가요?",
+            "숫자 힌트로 칸을 칠해 그림을 완성하는 같은 종류의 퍼즐을 부르는 이름들입니다."
+          ],
+          [
+            "처음인데 어떤 단계부터 하면 좋나요?",
+            "픽토그리드는 Beginner, Normal, Hard 단계를 제공합니다. 처음이라면 Beginner부터 시작하세요."
+          ],
+          [
+            "막혔을 때는 어떻게 하나요?",
+            "힌트를 사용하거나, 실행 취소로 이전 상태로 돌아가 다시 풀 수 있습니다."
+          ],
+          [
+            "무료인가요?",
+            "App Store에서 무료로 내려받을 수 있습니다."
+          ]
+        ]
+      }
     },
     "en": {
       "title": "PictoGrid - Free Nonogram (Picross) Puzzle Game",
-      "description": "A free nonogram (picross) game. Follow number clues to reveal pixel pictures, with Beginner, Normal and Hard stages."
+      "description": "A free nonogram (picross) game. Follow number clues to reveal pixel pictures, with Beginner, Normal and Hard stages.",
+      "guide": {
+        "howto": "How to solve a nonogram",
+        "steps": [
+          "The numbers beside each row and above each column are the lengths of the filled runs in that line.",
+          "When there are several numbers, the runs appear in that order with at least one empty square between them.",
+          "Start with large numbers. In a line of 10 with the clue 7, squares 4 to 7 are filled wherever the run sits.",
+          "Use what you learn from rows to solve columns, then go back to the rows and repeat."
+        ],
+        "faq": [
+          [
+            "Are nonogram and picross the same thing?",
+            "Yes. Both names refer to the puzzle where number clues tell you which squares to fill to reveal a picture."
+          ],
+          [
+            "Which stage should a beginner choose?",
+            "PictoGrid has Beginner, Normal and Hard stages. Start with Beginner."
+          ],
+          [
+            "What if I get stuck?",
+            "Use a hint, or undo your moves and try another line."
+          ],
+          [
+            "Is it free?",
+            "It is a free download on the App Store."
+          ]
+        ]
+      }
     },
     "category": "GameApplication",
     "free": true
@@ -98,11 +152,65 @@
   "noisesnap": {
     "ko": {
       "title": "소음 측정 앱 무료 - 데시벨 측정기 노이즈 스냅",
-      "description": "휴대폰 마이크로 주변 소음(데시벨)을 추정하는 무료 소음 측정 앱. 측정 데이터는 기기에만 남습니다. 참고용이며 인증 소음계가 아닙니다."
+      "description": "휴대폰 마이크로 주변 소음(데시벨)을 추정하는 무료 소음 측정 앱. 측정 데이터는 기기에만 남습니다. 참고용이며 인증 소음계가 아닙니다.",
+      "guide": {
+        "howto": "소음 측정하는 법",
+        "steps": [
+          "앱을 열고 마이크 접근을 허용합니다.",
+          "마이크를 가리지 않게 잡습니다. 케이스, 바람, 기기 방향, 블루투스 헤드셋에 따라 값이 달라질 수 있습니다.",
+          "한순간의 값보다 평균과 최댓값을 함께 보세요.",
+          "장소나 시간을 비교할 때는 같은 기기를 같은 방식으로 두고 측정합니다."
+        ],
+        "faq": [
+          [
+            "몇 데시벨이면 시끄러운 건가요?",
+            "일반적으로 알려진 대략적인 예는 조용한 도서관 40dB, 일상 대화 60dB, 혼잡한 도로 80dB 안팎입니다. 휴대폰 측정값은 기기마다 달라 이 수치와 차이가 날 수 있습니다."
+          ],
+          [
+            "층간소음 증거로 쓸 수 있나요?",
+            "NoiseSnap은 인증된 소음계가 아니며 값은 참고용입니다. 공식 증빙이 필요하면 인증 장비를 쓰는 측정 기관에 문의하세요."
+          ],
+          [
+            "녹음 파일이 어딘가로 전송되나요?",
+            "아니요. 녹음은 기본으로 꺼져 있고, 켜면 기기에만 저장되며 업로드하지 않습니다."
+          ],
+          [
+            "무료인가요?",
+            "App Store에서 무료로 내려받을 수 있습니다."
+          ]
+        ]
+      }
     },
     "en": {
       "title": "NoiseSnap - Free Noise Meter (Decibel) App",
-      "description": "Estimate ambient noise in dB with your device mic. Data stays on device. For reference only, not a certified meter."
+      "description": "Estimate ambient noise in dB with your device mic. Data stays on device. For reference only, not a certified meter.",
+      "guide": {
+        "howto": "How to measure noise",
+        "steps": [
+          "Open the app and allow microphone access.",
+          "Keep the microphone uncovered. Cases, wind, device orientation and Bluetooth headsets can change the reading.",
+          "Look at the average and maximum, not just a single instant value.",
+          "To compare places or times, use the same device held the same way."
+        ],
+        "faq": [
+          [
+            "How many decibels is loud?",
+            "Commonly cited rough examples are about 40 dB for a quiet library, 60 dB for conversation and 80 dB for busy traffic. Phone readings vary by device and may differ from these."
+          ],
+          [
+            "Can I use the readings as official evidence?",
+            "NoiseSnap is not a certified sound level meter and its values are for reference only. For official evidence, ask a measurement service that uses certified equipment."
+          ],
+          [
+            "Are recordings uploaded?",
+            "No. Recording is off by default. When enabled, files are saved on your device only and never uploaded."
+          ],
+          [
+            "Is it free?",
+            "It is a free download on the App Store."
+          ]
+        ]
+      }
     },
     "category": "UtilitiesApplication",
     "free": true
