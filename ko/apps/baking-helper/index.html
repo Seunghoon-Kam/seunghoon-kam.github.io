@@ -19,6 +19,17 @@
     <meta property="og:image" content="https://play-lh.googleusercontent.com/MBVPV9lzTujRooEUZTjgH2xrkFJY6Y0lQUIjblRmfa2hboXWVtM8OgfsPvcUM2GmJa5p13MZ5h40Qz1AVEfznw=w512-h512">
     <meta name="twitter:image" content="https://play-lh.googleusercontent.com/MBVPV9lzTujRooEUZTjgH2xrkFJY6Y0lQUIjblRmfa2hboXWVtM8OgfsPvcUM2GmJa5p13MZ5h40Qz1AVEfznw=w512-h512">
     <link rel="stylesheet" href="../../../assets/css/style.css">
+    <script>
+    (function () {
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
+        var chosen;
+        try { chosen = sessionStorage.lang; } catch (e) {}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "ko") {
+            location.replace("../../../apps/baking-helper/" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "베이킹 도우미 - 계량 단위 환산", "description": "밀가루·설탕·버터를 컵↔그램으로 환산하고 레시피에 저장하세요. 쿠킹 타이머까지 있는 베이킹 앱.", "inLanguage": "ko", "url": "https://seunghoon-kam.github.io/ko/apps/baking-helper/", "image": "https://play-lh.googleusercontent.com/MBVPV9lzTujRooEUZTjgH2xrkFJY6Y0lQUIjblRmfa2hboXWVtM8OgfsPvcUM2GmJa5p13MZ5h40Qz1AVEfznw=w512-h512", "operatingSystem": "iOS, Android", "applicationCategory": "UtilitiesApplication", "screenshot": ["https://seunghoon-kam.github.io/assets/images/screenshots/baking-helper/01.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/baking-helper/02.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/baking-helper/03.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/baking-helper/04.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/baking-helper/05.jpg"], "installUrl": ["https://apps.apple.com/app/baking-helper-lite/id518923971", "https://play.google.com/store/apps/details?id=kam.app.baking_helper_flutter"], "author": {"@type": "Person", "name": "Kevin Kam"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
@@ -72,7 +83,8 @@ US·메트릭·UK·아시아 컵부터 큰술, 작은술, 그램, 온스까지 �
     <footer>
         <div class="container">
             <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
-            <p class="contact"><a href="../../../apps/baking-helper/" lang="en" hreflang="en" onclick="try{localStorage.lang='en'}catch(e){}">English</a></p>
+            <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
+            <p class="contact"><a href="../../../apps/baking-helper/" lang="en" hreflang="en" onclick="try{sessionStorage.lang='en'}catch(e){}">English</a></p>
         </div>
     </footer>
     <script>

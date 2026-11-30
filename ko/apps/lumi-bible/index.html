@@ -19,6 +19,17 @@
     <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/dc/a1/55dca14a-7c7b-5599-5413-45110f3e5a90/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg">
     <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/dc/a1/55dca14a-7c7b-5599-5413-45110f3e5a90/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg">
     <link rel="stylesheet" href="../../../assets/css/style.css">
+    <script>
+    (function () {
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
+        var chosen;
+        try { chosen = sessionStorage.lang; } catch (e) {}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "ko") {
+            location.replace("../../../apps/lumi-bible/" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "루미 바이블 - AI 번역", "description": "AI 번역과 오디오 기능을 제공하는 성경 앱. 읽기와 듣기, 빠른 검색, 북마크를 지원합니다.", "inLanguage": "ko", "url": "https://seunghoon-kam.github.io/ko/apps/lumi-bible/", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/dc/a1/55dca14a-7c7b-5599-5413-45110f3e5a90/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg", "operatingSystem": "iOS, Android", "applicationCategory": "BookApplication", "screenshot": ["https://seunghoon-kam.github.io/assets/images/screenshots/lumi-bible/01.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/lumi-bible/02.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/lumi-bible/03.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/lumi-bible/04.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/lumi-bible/05.jpg"], "installUrl": ["https://apps.apple.com/app/lumi-bible-ai-translated/id6760752631", "https://play.google.com/store/apps/details?id=kam.app.lumibible"], "author": {"@type": "Person", "name": "Kevin Kam"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
@@ -83,7 +94,8 @@
     <footer>
         <div class="container">
             <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
-            <p class="contact"><a href="../../../apps/lumi-bible/" lang="en" hreflang="en" onclick="try{localStorage.lang='en'}catch(e){}">English</a></p>
+            <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
+            <p class="contact"><a href="../../../apps/lumi-bible/" lang="en" hreflang="en" onclick="try{sessionStorage.lang='en'}catch(e){}">English</a></p>
         </div>
     </footer>
     <script>

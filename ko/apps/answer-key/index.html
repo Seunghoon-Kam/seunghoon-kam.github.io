@@ -19,6 +19,17 @@
     <meta property="og:image" content="https://play-lh.googleusercontent.com/BO0KQ4YDk4hIuE298E7s0HOEnw9d3uH3rCRVRNAZwGzTFDpHWk0AIkpTsgVZbfp7qgIVu88uXDybHdPxEmG2=w512-h512">
     <meta name="twitter:image" content="https://play-lh.googleusercontent.com/BO0KQ4YDk4hIuE298E7s0HOEnw9d3uH3rCRVRNAZwGzTFDpHWk0AIkpTsgVZbfp7qgIVu88uXDybHdPxEmG2=w512-h512">
     <link rel="stylesheet" href="../../../assets/css/style.css">
+    <script>
+    (function () {
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
+        var chosen;
+        try { chosen = sessionStorage.lang; } catch (e) {}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "ko") {
+            location.replace("../../../apps/answer-key/" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Answer Key - 해결의 카드", "description": "망설여질 때 카드 한 장을 뽑아 간결한 메시지를 확인하는 답 카드 앱, Answer Key.", "inLanguage": "ko", "url": "https://seunghoon-kam.github.io/ko/apps/answer-key/", "image": "https://play-lh.googleusercontent.com/BO0KQ4YDk4hIuE298E7s0HOEnw9d3uH3rCRVRNAZwGzTFDpHWk0AIkpTsgVZbfp7qgIVu88uXDybHdPxEmG2=w512-h512", "operatingSystem": "Android", "applicationCategory": "EntertainmentApplication", "screenshot": ["https://seunghoon-kam.github.io/assets/images/screenshots/answer-key/01.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/answer-key/02.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/answer-key/03.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/answer-key/04.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/answer-key/05.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/answer-key/06.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/answer-key/07.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/answer-key/08.jpg"], "installUrl": ["https://play.google.com/store/apps/details?id=kam.app.answerkey"], "author": {"@type": "Person", "name": "Kevin Kam"}}</script>
 </head>
 <body>
@@ -72,7 +83,8 @@
     <footer>
         <div class="container">
             <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
-            <p class="contact"><a href="../../../apps/answer-key/" lang="en" hreflang="en" onclick="try{localStorage.lang='en'}catch(e){}">English</a></p>
+            <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
+            <p class="contact"><a href="../../../apps/answer-key/" lang="en" hreflang="en" onclick="try{sessionStorage.lang='en'}catch(e){}">English</a></p>
         </div>
     </footer>
     <script>

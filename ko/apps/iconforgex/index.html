@@ -19,6 +19,17 @@
     <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/3e/ef/bd3eef79-7fc7-eddc-df16-d7c002ff0a16/Placeholder.mill/400x400bb.webp">
     <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/3e/ef/bd3eef79-7fc7-eddc-df16-d7c002ff0a16/Placeholder.mill/400x400bb.webp">
     <link rel="stylesheet" href="../../../assets/css/style.css">
+    <script>
+    (function () {
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
+        var chosen;
+        try { chosen = sessionStorage.lang; } catch (e) {}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "ko") {
+            location.replace("../../../apps/iconforgex/" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "IconForgeX", "description": "이미지 한 장으로 iOS, iPadOS, watchOS, macOS, Android 앱 아이콘을 만드는 macOS 앱.", "inLanguage": "ko", "url": "https://seunghoon-kam.github.io/ko/apps/iconforgex/", "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/3e/ef/bd3eef79-7fc7-eddc-df16-d7c002ff0a16/Placeholder.mill/400x400bb.webp", "operatingSystem": "macOS", "applicationCategory": "DeveloperApplication", "screenshot": ["https://seunghoon-kam.github.io/assets/images/screenshots/iconforgex/01.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/iconforgex/02.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/iconforgex/03.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/iconforgex/04.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/iconforgex/05.jpg"], "installUrl": ["https://apps.apple.com/us/app/iconforgex/id6756529649"], "author": {"@type": "Person", "name": "Kevin Kam"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
@@ -83,7 +94,8 @@ IconForgeX로 아이콘 작업을 더 단순하게.</p>
     <footer>
         <div class="container">
             <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
-            <p class="contact"><a href="../../../apps/iconforgex/" lang="en" hreflang="en" onclick="try{localStorage.lang='en'}catch(e){}">English</a></p>
+            <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
+            <p class="contact"><a href="../../../apps/iconforgex/" lang="en" hreflang="en" onclick="try{sessionStorage.lang='en'}catch(e){}">English</a></p>
         </div>
     </footer>
     <script>

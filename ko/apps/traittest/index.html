@@ -19,6 +19,17 @@
     <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/b0/6b/33b06b1b-e7fc-f459-58df-3146cfb8d180/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg">
     <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/b0/6b/33b06b1b-e7fc-f459-58df-3146cfb8d180/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg">
     <link rel="stylesheet" href="../../../assets/css/style.css">
+    <script>
+    (function () {
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
+        var chosen;
+        try { chosen = sessionStorage.lang; } catch (e) {}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "ko") {
+            location.replace("../../../apps/traittest/" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "내 성격 성향 검사 - Big Five, MBTI", "description": "빅파이브 모델 기반 무료 성격 테스트. 50문항·100문항 선택, MBTI 스타일 유형, 차트와 결과 이미지 공유. 자기이해·오락 목적입니다.", "inLanguage": "ko", "url": "https://seunghoon-kam.github.io/ko/apps/traittest/", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/b0/6b/33b06b1b-e7fc-f459-58df-3146cfb8d180/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg", "operatingSystem": "iOS, Android", "applicationCategory": "LifestyleApplication", "screenshot": ["https://seunghoon-kam.github.io/assets/images/screenshots/traittest/01.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/traittest/02.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/traittest/03.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/traittest/04.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/traittest/05.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/traittest/06.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/traittest/07.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/traittest/08.jpg"], "installUrl": ["https://apps.apple.com/us/app/traittest-big-five-mbti/id6758102524", "https://play.google.com/store/apps/details?id=kam.app.traittest"], "author": {"@type": "Person", "name": "Kevin Kam"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
@@ -73,7 +84,8 @@
     <footer>
         <div class="container">
             <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
-            <p class="contact"><a href="../../../apps/traittest/" lang="en" hreflang="en" onclick="try{localStorage.lang='en'}catch(e){}">English</a></p>
+            <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
+            <p class="contact"><a href="../../../apps/traittest/" lang="en" hreflang="en" onclick="try{sessionStorage.lang='en'}catch(e){}">English</a></p>
         </div>
     </footer>
     <script>

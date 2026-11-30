@@ -19,6 +19,17 @@
     <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/e7/32/6de73255-5918-d5d7-7a21-15a7629b0d6c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg">
     <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/e7/32/6de73255-5918-d5d7-7a21-15a7629b0d6c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg">
     <link rel="stylesheet" href="../../../assets/css/style.css">
+    <script>
+    (function () {
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
+        var chosen;
+        try { chosen = sessionStorage.lang; } catch (e) {}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "ko") {
+            location.replace("../../../apps/daily-quote-spark/" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "오늘의 한줄명언", "description": "매일 새로운 명언 한 줄. 홈 화면·잠금 화면 위젯과 간편한 공유를 지원하는 무료 명언 앱.", "inLanguage": "ko", "url": "https://seunghoon-kam.github.io/ko/apps/daily-quote-spark/", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/e7/32/6de73255-5918-d5d7-7a21-15a7629b0d6c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg", "operatingSystem": "iOS, Android", "applicationCategory": "LifestyleApplication", "screenshot": ["https://seunghoon-kam.github.io/assets/images/screenshots/daily-quote-spark/01.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/daily-quote-spark/02.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/daily-quote-spark/03.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/daily-quote-spark/04.jpg"], "installUrl": ["https://apps.apple.com/app/daily-quote-spark/id6755220071", "https://play.google.com/store/apps/details?id=com.dailyquotespark"], "author": {"@type": "Person", "name": "Kevin Kam"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
@@ -69,7 +80,8 @@
     <footer>
         <div class="container">
             <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
-            <p class="contact"><a href="../../../apps/daily-quote-spark/" lang="en" hreflang="en" onclick="try{localStorage.lang='en'}catch(e){}">English</a></p>
+            <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
+            <p class="contact"><a href="../../../apps/daily-quote-spark/" lang="en" hreflang="en" onclick="try{sessionStorage.lang='en'}catch(e){}">English</a></p>
         </div>
     </footer>
     <script>

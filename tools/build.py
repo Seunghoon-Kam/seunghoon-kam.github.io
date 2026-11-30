@@ -17,6 +17,8 @@ SITE = "https://seunghoon-kam.github.io"
 YEAR = 2026
 CONTACT = os.environ.get("SITE_CONTACT_EMAIL", "").strip()
 LANGS = ("en", "ko")
+# Search Console ownership tag for the root page. Keep it, or verification is lost.
+GOOGLE_VERIFICATION = "8K4xksHg82AallD9G5isOBGVQu9Yfgis9xv-zt3ch4c"
 T = {
     "en": {"subtitle": "Mobile App Developer", "back": "Back to Apps", "shots": "Screenshots",
            "shot": "screenshot", "icon": "icon",
@@ -116,32 +118,37 @@ def page(lang, paths, title, description, image, header, body, jsonld):
     # Every path in the page is relative, so the files also work when opened from disk.
     prefix = "../" * paths[lang].count("/", 1) or "./"
     switch = (f'<a href="{paths[other]}" lang="{other}" hreflang="{other}" '
-              f'onclick="try{{localStorage.lang=\'{other}\'}}catch(e){{}}">{t["other"]}</a>')
+              f'onclick="try{{sessionStorage.lang=\'{other}\'}}catch(e){{}}">{t["other"]}</a>')
     alternates = "\n".join(
         f'    <link rel="alternate" hreflang="{code}" href="{SITE}{paths[code]}">' for code in LANGS)
     og_image = f'''
     <meta property="og:image" content="{e(image)}">
     <meta name="twitter:image" content="{e(image)}">''' if image else ""
-    # Korean browsers get the Korean page, as before, unless the visitor picked English.
+    # Korean browsers see Korean, all others English. A language picked in the footer wins for that visit.
+    # Search crawlers are never redirected: they browse as English and would lose the Korean pages.
     redirect = f'''
     <script>
     (function () {{
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
         var chosen;
-        try {{ chosen = localStorage.lang; }} catch (e) {{}}
-        if (!chosen && (navigator.language || "").indexOf("ko") === 0) {{
-            location.replace("{prefix}{paths["ko"][1:]}" + (location.protocol === "file:" ? "index.html" : ""));
+        try {{ chosen = sessionStorage.lang; }} catch (e) {{}}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "{lang}") {{
+            location.replace("{prefix}{paths[other][1:]}" + (location.protocol === "file:" ? "index.html" : ""));
         }}
     }})();
-    </script>''' if lang == "en" else ""
+    </script>'''
     contact = f'\n            <p class="contact">Contact: <a href="mailto:{e(CONTACT)}">{e(CONTACT)}</a></p>' if CONTACT else ""
     ld = json.dumps(jsonld, ensure_ascii=False).replace("<", "\\u003c")
+    verify = (f'\n    <meta name="google-site-verification" content="{GOOGLE_VERIFICATION}">'
+              if paths[lang] == "/" else "")
     html = f'''<!DOCTYPE html>
 <html lang="{lang}">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{e(title)}</title>
-    <meta name="description" content="{e(description)}">
+    <meta name="description" content="{e(description)}">{verify}
     <link rel="canonical" href="{url}">
 {alternates}
     <link rel="alternate" hreflang="x-default" href="{SITE}{paths["en"]}">

@@ -19,6 +19,17 @@
     <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/a7/50/0ea75019-8896-b642-df57-adf0db8ca811/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg">
     <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/a7/50/0ea75019-8896-b642-df57-adf0db8ca811/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg">
     <link rel="stylesheet" href="../../../assets/css/style.css">
+    <script>
+    (function () {
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
+        var chosen;
+        try { chosen = sessionStorage.lang; } catch (e) {}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "ko") {
+            location.replace("../../../apps/ladder-game/" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "나만 이기는 사다리", "description": "결과를 몰래 미리 정할 수 있는 사다리 타기 게임. 설정하지 않으면 일반 사다리처럼 랜덤으로 진행됩니다.", "inLanguage": "ko", "url": "https://seunghoon-kam.github.io/ko/apps/ladder-game/", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/a7/50/0ea75019-8896-b642-df57-adf0db8ca811/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg", "operatingSystem": "iOS, Android", "applicationCategory": "GameApplication", "screenshot": ["https://seunghoon-kam.github.io/assets/images/screenshots/ladder-game/01.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/ladder-game/02.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/ladder-game/03.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/ladder-game/04.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/ladder-game/05.jpg"], "installUrl": ["https://apps.apple.com/app/ladder-game-i-always-win/id603396325", "https://play.google.com/store/apps/details?id=kam.app.laddergame"], "author": {"@type": "Person", "name": "Kevin Kam"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
@@ -94,7 +105,8 @@ START 화면에서 플레이어를 먼저 선택하고 원하는 결과를 선�
     <footer>
         <div class="container">
             <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
-            <p class="contact"><a href="../../../apps/ladder-game/" lang="en" hreflang="en" onclick="try{localStorage.lang='en'}catch(e){}">English</a></p>
+            <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
+            <p class="contact"><a href="../../../apps/ladder-game/" lang="en" hreflang="en" onclick="try{sessionStorage.lang='en'}catch(e){}">English</a></p>
         </div>
     </footer>
     <script>

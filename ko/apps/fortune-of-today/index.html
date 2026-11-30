@@ -19,6 +19,17 @@
     <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/1f/25/6a1f259a-9350-ffbf-6a8c-045f625c6e4f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg">
     <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/1f/25/6a1f259a-9350-ffbf-6a8c-045f625c6e4f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg">
     <link rel="stylesheet" href="../../../assets/css/style.css">
+    <script>
+    (function () {
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
+        var chosen;
+        try { chosen = sessionStorage.lang; } catch (e) {}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "ko") {
+            location.replace("../../../apps/fortune-of-today/" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "오늘의 운세 - 4가지 운세보기", "description": "양력·음력 생년월일로 보는 오늘의 운세. 당일·연애·재물·주의 운세와 띠, 별자리, 탄생석까지 한눈에.", "inLanguage": "ko", "url": "https://seunghoon-kam.github.io/ko/apps/fortune-of-today/", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/1f/25/6a1f259a-9350-ffbf-6a8c-045f625c6e4f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg", "operatingSystem": "iOS, Android", "applicationCategory": "EntertainmentApplication", "screenshot": ["https://seunghoon-kam.github.io/assets/images/screenshots/fortune-of-today/01.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/fortune-of-today/02.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/fortune-of-today/03.jpg"], "installUrl": ["https://apps.apple.com/app/fortune-of-today/id483993492", "https://play.google.com/store/apps/details?id=kam.app.fortuneoftoday"], "author": {"@type": "Person", "name": "Kevin Kam"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
@@ -71,7 +82,8 @@
     <footer>
         <div class="container">
             <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
-            <p class="contact"><a href="../../../apps/fortune-of-today/" lang="en" hreflang="en" onclick="try{localStorage.lang='en'}catch(e){}">English</a></p>
+            <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
+            <p class="contact"><a href="../../../apps/fortune-of-today/" lang="en" hreflang="en" onclick="try{sessionStorage.lang='en'}catch(e){}">English</a></p>
         </div>
     </footer>
     <script>

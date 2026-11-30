@@ -21,9 +21,11 @@
     <link rel="stylesheet" href="../../assets/css/style.css">
     <script>
     (function () {
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
         var chosen;
-        try { chosen = localStorage.lang; } catch (e) {}
-        if (!chosen && (navigator.language || "").indexOf("ko") === 0) {
+        try { chosen = sessionStorage.lang; } catch (e) {}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "en") {
             location.replace("../../ko/apps/korean-pick-today/" + (location.protocol === "file:" ? "index.html" : ""));
         }
     })();
@@ -75,7 +77,8 @@ A simple and effective way to build your Korean vocabulary step by step.</p>
     <footer>
         <div class="container">
             <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
-            <p class="contact"><a href="../../ko/apps/korean-pick-today/" lang="ko" hreflang="ko" onclick="try{localStorage.lang='ko'}catch(e){}">한국어</a></p>
+            <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
+            <p class="contact"><a href="../../ko/apps/korean-pick-today/" lang="ko" hreflang="ko" onclick="try{sessionStorage.lang='ko'}catch(e){}">한국어</a></p>
         </div>
     </footer>
     <script>

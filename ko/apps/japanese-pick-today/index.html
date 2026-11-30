@@ -19,6 +19,17 @@
     <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/a8/90/16a890bb-7067-8284-4f01-4d8c12497340/Placeholder.mill/400x400bb.webp">
     <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/a8/90/16a890bb-7067-8284-4f01-4d8c12497340/Placeholder.mill/400x400bb.webp">
     <link rel="stylesheet" href="../../../assets/css/style.css">
+    <script>
+    (function () {
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
+        var chosen;
+        try { chosen = sessionStorage.lang; } catch (e) {}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "ko") {
+            location.replace("../../../apps/japanese-pick-today/" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "오늘의 일본어픽", "description": "하루 한 개의 일본어 단어를 예문과 함께 배우는 앱. 북마크로 복습할 수 있습니다.", "inLanguage": "ko", "url": "https://seunghoon-kam.github.io/ko/apps/japanese-pick-today/", "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/a8/90/16a890bb-7067-8284-4f01-4d8c12497340/Placeholder.mill/400x400bb.webp", "operatingSystem": "iOS", "applicationCategory": "EducationalApplication", "screenshot": ["https://seunghoon-kam.github.io/assets/images/screenshots/japanese-pick-today/01.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/japanese-pick-today/02.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/japanese-pick-today/03.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/japanese-pick-today/04.jpg"], "installUrl": ["https://apps.apple.com/us/app/japanese-pick-today/id6756307057"], "author": {"@type": "Person", "name": "Kevin Kam"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
@@ -68,7 +79,8 @@ Japanese Pick Today는 매일 제공되는 단어와 쉬운 예문으로 부담 
     <footer>
         <div class="container">
             <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
-            <p class="contact"><a href="../../../apps/japanese-pick-today/" lang="en" hreflang="en" onclick="try{localStorage.lang='en'}catch(e){}">English</a></p>
+            <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
+            <p class="contact"><a href="../../../apps/japanese-pick-today/" lang="en" hreflang="en" onclick="try{sessionStorage.lang='en'}catch(e){}">English</a></p>
         </div>
     </footer>
     <script>

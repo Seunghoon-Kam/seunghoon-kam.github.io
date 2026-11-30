@@ -19,6 +19,17 @@
     <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/75/ee/ed75ee34-e744-6770-c6af-f9673a76f23a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg">
     <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/75/ee/ed75ee34-e744-6770-c6af-f9673a76f23a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg">
     <link rel="stylesheet" href="../../../assets/css/style.css">
+    <script>
+    (function () {
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
+        var chosen;
+        try { chosen = sessionStorage.lang; } catch (e) {}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "ko") {
+            location.replace("../../../apps/stone-grid-gomoku/" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "스톤 그리드 - 오목", "description": "AI 대전과 2인 플레이를 지원하는 무료 오목 앱. 15x15·19x19 오목판, 난이도 선택, 블라인드 모드.", "inLanguage": "ko", "url": "https://seunghoon-kam.github.io/ko/apps/stone-grid-gomoku/", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/75/ee/ed75ee34-e744-6770-c6af-f9673a76f23a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg", "operatingSystem": "iOS, Android", "applicationCategory": "GameApplication", "screenshot": ["https://seunghoon-kam.github.io/assets/images/screenshots/stone-grid-gomoku/01.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/stone-grid-gomoku/02.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/stone-grid-gomoku/03.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/stone-grid-gomoku/04.jpg"], "installUrl": ["https://apps.apple.com/app/stone-grid-gomoku/id6772341849", "https://play.google.com/store/apps/details?id=kam.app.stonegrid.gomoku"], "author": {"@type": "Person", "name": "Kevin Kam"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
@@ -77,7 +88,8 @@ AI와 대전하거나, 같은 기기에서 친구와 2인 플레이를 즐겨보
     <footer>
         <div class="container">
             <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
-            <p class="contact"><a href="../../../apps/stone-grid-gomoku/" lang="en" hreflang="en" onclick="try{localStorage.lang='en'}catch(e){}">English</a></p>
+            <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
+            <p class="contact"><a href="../../../apps/stone-grid-gomoku/" lang="en" hreflang="en" onclick="try{sessionStorage.lang='en'}catch(e){}">English</a></p>
         </div>
     </footer>
     <script>

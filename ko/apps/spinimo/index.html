@@ -19,6 +19,17 @@
     <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/b9/d3/69b9d36f-0a8a-0b49-ef77-2a9861f0a686/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg">
     <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/b9/d3/69b9d36f-0a8a-0b49-ef77-2a9861f0a686/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg">
     <link rel="stylesheet" href="../../../assets/css/style.css">
+    <script>
+    (function () {
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
+        var chosen;
+        try { chosen = sessionStorage.lang; } catch (e) {}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "ko") {
+            location.replace("../../../apps/spinimo/" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Spinimo - 돌림판", "description": "메뉴, 순서, 팀을 정할 때 쓰는 랜덤 돌림판. 모든 항목이 같은 확률로 뽑히며 계정 없이 오프라인에서도 사용할 수 있습니다.", "inLanguage": "ko", "url": "https://seunghoon-kam.github.io/ko/apps/spinimo/", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/b9/d3/69b9d36f-0a8a-0b49-ef77-2a9861f0a686/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg", "operatingSystem": "iOS, Android", "applicationCategory": "UtilitiesApplication", "screenshot": ["https://seunghoon-kam.github.io/assets/images/screenshots/spinimo/01.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/spinimo/02.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/spinimo/03.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/spinimo/04.jpg"], "installUrl": ["https://apps.apple.com/us/app/spinimo-decision-wheel/id6815508118", "https://play.google.com/store/apps/details?id=kam.app.spinimo"], "author": {"@type": "Person", "name": "Kevin Kam"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
@@ -63,7 +74,8 @@
     <footer>
         <div class="container">
             <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
-            <p class="contact"><a href="../../../apps/spinimo/" lang="en" hreflang="en" onclick="try{localStorage.lang='en'}catch(e){}">English</a></p>
+            <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
+            <p class="contact"><a href="../../../apps/spinimo/" lang="en" hreflang="en" onclick="try{sessionStorage.lang='en'}catch(e){}">English</a></p>
         </div>
     </footer>
     <script>

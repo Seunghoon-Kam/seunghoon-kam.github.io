@@ -19,6 +19,17 @@
     <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/02/67/a002679c-734b-d2ee-105f-dfc7fde751e1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg">
     <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/02/67/a002679c-734b-d2ee-105f-dfc7fde751e1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg">
     <link rel="stylesheet" href="../../../assets/css/style.css">
+    <script>
+    (function () {
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
+        var chosen;
+        try { chosen = sessionStorage.lang; } catch (e) {}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "ko") {
+            location.replace("../../../apps/noisesnap/" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "노이즈 스냅 - 소음 측정기", "description": "휴대폰 마이크로 주변 소음(데시벨)을 추정하는 무료 소음 측정 앱. 측정 데이터는 기기에만 남습니다. 참고용이며 인증 소음계가 아닙니다.", "inLanguage": "ko", "url": "https://seunghoon-kam.github.io/ko/apps/noisesnap/", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/02/67/a002679c-734b-d2ee-105f-dfc7fde751e1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg", "operatingSystem": "iOS, Android", "applicationCategory": "UtilitiesApplication", "screenshot": ["https://seunghoon-kam.github.io/assets/images/screenshots/noisesnap/01.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/noisesnap/02.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/noisesnap/03.jpg"], "installUrl": ["https://apps.apple.com/us/app/noisesnap-noise-meter/id6761031366", "https://play.google.com/store/apps/details?id=kam.app.noisesnap"], "author": {"@type": "Person", "name": "Kevin Kam"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
@@ -69,7 +80,8 @@
     <footer>
         <div class="container">
             <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
-            <p class="contact"><a href="../../../apps/noisesnap/" lang="en" hreflang="en" onclick="try{localStorage.lang='en'}catch(e){}">English</a></p>
+            <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
+            <p class="contact"><a href="../../../apps/noisesnap/" lang="en" hreflang="en" onclick="try{sessionStorage.lang='en'}catch(e){}">English</a></p>
         </div>
     </footer>
     <script>

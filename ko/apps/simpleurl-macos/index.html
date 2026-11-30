@@ -19,6 +19,17 @@
     <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/e2/98/bde298b6-8c99-7e79-f74a-c9b41c7add17/AppIcon-0-0-85-220-0-0-5-0-2x.png/512x512bb.png">
     <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/e2/98/bde298b6-8c99-7e79-f74a-c9b41c7add17/AppIcon-0-0-85-220-0-0-5-0-2x.png/512x512bb.png">
     <link rel="stylesheet" href="../../../assets/css/style.css">
+    <script>
+    (function () {
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
+        var chosen;
+        try { chosen = sessionStorage.lang; } catch (e) {}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "ko") {
+            location.replace("../../../apps/simpleurl-macos/" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "SimpleURL - URL Shortener", "description": "클릭 한 번으로 URL을 단축하고 QR 코드를 만드는 macOS 앱. 광고와 회원가입이 없습니다.", "inLanguage": "ko", "url": "https://seunghoon-kam.github.io/ko/apps/simpleurl-macos/", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/e2/98/bde298b6-8c99-7e79-f74a-c9b41c7add17/AppIcon-0-0-85-220-0-0-5-0-2x.png/512x512bb.png", "operatingSystem": "macOS", "applicationCategory": "UtilitiesApplication", "screenshot": ["https://seunghoon-kam.github.io/assets/images/screenshots/simpleurl-macos/01.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/simpleurl-macos/02.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/simpleurl-macos/03.jpg"], "installUrl": ["https://apps.apple.com/us/app/simpleurl-url-shortener/id1521381018"], "author": {"@type": "Person", "name": "Kevin Kam"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
@@ -74,7 +85,8 @@
     <footer>
         <div class="container">
             <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
-            <p class="contact"><a href="../../../apps/simpleurl-macos/" lang="en" hreflang="en" onclick="try{localStorage.lang='en'}catch(e){}">English</a></p>
+            <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
+            <p class="contact"><a href="../../../apps/simpleurl-macos/" lang="en" hreflang="en" onclick="try{sessionStorage.lang='en'}catch(e){}">English</a></p>
         </div>
     </footer>
     <script>

@@ -19,6 +19,17 @@
     <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/a8/fe/94a8fece-de03-f2f7-52ef-1b54da2f24ea/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg">
     <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/a8/fe/94a8fece-de03-f2f7-52ef-1b54da2f24ea/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg">
     <link rel="stylesheet" href="../../../assets/css/style.css">
+    <script>
+    (function () {
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
+        var chosen;
+        try { chosen = sessionStorage.lang; } catch (e) {}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "ko") {
+            location.replace("../../../apps/sudoku-heaven/" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "스도쿠 헤븐", "description": "쉬움부터 마스터까지 즐기는 클래식 스도쿠. 데일리 챌린지, 스테이지 모드, 메모, 힌트를 지원하는 무료 앱.", "inLanguage": "ko", "url": "https://seunghoon-kam.github.io/ko/apps/sudoku-heaven/", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/a8/fe/94a8fece-de03-f2f7-52ef-1b54da2f24ea/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg", "operatingSystem": "iOS, Android", "applicationCategory": "GameApplication", "screenshot": ["https://seunghoon-kam.github.io/assets/images/screenshots/sudoku-heaven/01.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/sudoku-heaven/02.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/sudoku-heaven/03.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/sudoku-heaven/04.jpg", "https://seunghoon-kam.github.io/assets/images/screenshots/sudoku-heaven/05.jpg"], "installUrl": ["https://apps.apple.com/app/sudoku-heaven-daily-puzzle/id6770051890", "https://play.google.com/store/apps/details?id=kam.app.sudokuheaven"], "author": {"@type": "Person", "name": "Kevin Kam"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
@@ -76,7 +87,8 @@ Easy부터 Master까지 다양한 난이도
     <footer>
         <div class="container">
             <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
-            <p class="contact"><a href="../../../apps/sudoku-heaven/" lang="en" hreflang="en" onclick="try{localStorage.lang='en'}catch(e){}">English</a></p>
+            <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
+            <p class="contact"><a href="../../../apps/sudoku-heaven/" lang="en" hreflang="en" onclick="try{sessionStorage.lang='en'}catch(e){}">English</a></p>
         </div>
     </footer>
     <script>

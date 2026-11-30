@@ -17,6 +17,17 @@
     <meta property="og:url" content="https://seunghoon-kam.github.io/ko/">
     <meta name="twitter:card" content="summary">
     <link rel="stylesheet" href="../assets/css/style.css">
+    <script>
+    (function () {
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
+        var chosen;
+        try { chosen = sessionStorage.lang; } catch (e) {}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "ko") {
+            location.replace("../" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://seunghoon-kam.github.io/ko/apps/pirate-roulette/", "name": "해적 룰렛 모바일"}, {"@type": "ListItem", "position": 2, "url": "https://seunghoon-kam.github.io/ko/apps/arrow-escape/", "name": "Arrow Escape - 화살 탈출 퍼즐"}, {"@type": "ListItem", "position": 3, "url": "https://seunghoon-kam.github.io/ko/apps/spinimo/", "name": "Spinimo - 돌림판"}, {"@type": "ListItem", "position": 4, "url": "https://seunghoon-kam.github.io/ko/apps/croc-roulette/", "name": "악어 룰렛 - 복불복 한 판"}, {"@type": "ListItem", "position": 5, "url": "https://seunghoon-kam.github.io/ko/apps/pictogrid/", "name": "픽토그리드 - 노노그램"}, {"@type": "ListItem", "position": 6, "url": "https://seunghoon-kam.github.io/ko/apps/sudoku-heaven/", "name": "스도쿠 헤븐"}, {"@type": "ListItem", "position": 7, "url": "https://seunghoon-kam.github.io/ko/apps/stone-grid-gomoku/", "name": "스톤 그리드 - 오목"}, {"@type": "ListItem", "position": 8, "url": "https://seunghoon-kam.github.io/ko/apps/simpleurl/", "name": "SimpleURL"}, {"@type": "ListItem", "position": 9, "url": "https://seunghoon-kam.github.io/ko/apps/noisesnap/", "name": "노이즈 스냅 - 소음 측정기"}, {"@type": "ListItem", "position": 10, "url": "https://seunghoon-kam.github.io/ko/apps/traittest/", "name": "내 성격 성향 검사 - Big Five, MBTI"}, {"@type": "ListItem", "position": 11, "url": "https://seunghoon-kam.github.io/ko/apps/tarot-story/", "name": "타로 이야기"}, {"@type": "ListItem", "position": 12, "url": "https://seunghoon-kam.github.io/ko/apps/ladder-game/", "name": "나만 이기는 사다리"}, {"@type": "ListItem", "position": 13, "url": "https://seunghoon-kam.github.io/ko/apps/fortune-of-today/", "name": "오늘의 운세 - 4가지 운세보기"}, {"@type": "ListItem", "position": 14, "url": "https://seunghoon-kam.github.io/ko/apps/lumi-bible/", "name": "루미 바이블 - AI 번역"}, {"@type": "ListItem", "position": 15, "url": "https://seunghoon-kam.github.io/ko/apps/daily-quote-spark/", "name": "오늘의 한줄명언"}, {"@type": "ListItem", "position": 16, "url": "https://seunghoon-kam.github.io/ko/apps/proverb-of-the-day/", "name": "오늘의 속담"}, {"@type": "ListItem", "position": 17, "url": "https://seunghoon-kam.github.io/ko/apps/answer-key/", "name": "Answer Key - 해결의 카드"}, {"@type": "ListItem", "position": 18, "url": "https://seunghoon-kam.github.io/ko/apps/english-pick-today/", "name": "오늘의 영어픽"}, {"@type": "ListItem", "position": 19, "url": "https://seunghoon-kam.github.io/ko/apps/korean-pick-today/", "name": "오늘의 한국어픽"}, {"@type": "ListItem", "position": 20, "url": "https://seunghoon-kam.github.io/ko/apps/japanese-pick-today/", "name": "오늘의 일본어픽"}, {"@type": "ListItem", "position": 21, "url": "https://seunghoon-kam.github.io/ko/apps/baking-helper/", "name": "베이킹 도우미 - 계량 단위 환산"}, {"@type": "ListItem", "position": 22, "url": "https://seunghoon-kam.github.io/ko/apps/simpleurl-macos/", "name": "SimpleURL - URL Shortener"}, {"@type": "ListItem", "position": 23, "url": "https://seunghoon-kam.github.io/ko/apps/base64-studio/", "name": "Base64 Studio"}, {"@type": "ListItem", "position": 24, "url": "https://seunghoon-kam.github.io/ko/apps/iconforgex/", "name": "IconForgeX"}]}</script>
 </head>
 <body>
@@ -300,7 +311,8 @@
     <footer>
         <div class="container">
             <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
-            <p class="contact"><a href="../" lang="en" hreflang="en" onclick="try{localStorage.lang='en'}catch(e){}">English</a></p>
+            <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
+            <p class="contact"><a href="../" lang="en" hreflang="en" onclick="try{sessionStorage.lang='en'}catch(e){}">English</a></p>
         </div>
     </footer>
     <script>
