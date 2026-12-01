@@ -26,12 +26,12 @@ T = {
            "shot": "screenshot", "icon": "icon",
            "home_title": "Kevin Kam - Apps for iOS, Android and macOS",
            "home_desc": "Apps by Kevin Kam: puzzle and party games, utilities, learning and daily-reading apps for iOS, Android and macOS.",
-           "locale": "en_US", "faq": "FAQ", "other": "한국어"},
+           "locale": "en_US", "faq": "FAQ", "other": "한국어", "portfolio": "Portfolio"},
     "ko": {"subtitle": "모바일 앱 개발자", "back": "앱 목록으로", "shots": "스크린샷",
            "shot": "스크린샷", "icon": "아이콘",
            "home_title": "Kevin Kam 앱 모음 - 퍼즐 게임·유틸리티·학습 앱",
            "home_desc": "네모네모로직, 스도쿠, 오목, 소음 측정기, 돌림판 등 Kevin Kam이 만든 iOS·Android·macOS 앱 모음.",
-           "locale": "ko_KR", "faq": "자주 묻는 질문", "other": "English"},
+           "locale": "ko_KR", "faq": "자주 묻는 질문", "other": "English", "portfolio": "포트폴리오"},
 }
 
 
@@ -47,6 +47,10 @@ def e(text):
 
 def home_path(lang):
     return "/" if lang == "en" else "/ko/"
+
+
+def portfolio_path(lang):
+    return f"{home_path(lang)}portfolio/"
 
 
 def app_path(lang, slug):
@@ -291,6 +295,13 @@ def home_page(apps, lang):
                         <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="currentColor">T</text>
                     </svg>
                 </a>
+                <a href="{portfolio_path(lang)}" aria-label="{t["portfolio"]}" title="{t["portfolio"]}" class="social-link portfolio">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="3" y="7" width="18" height="13" rx="2"/>
+                        <path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/>
+                        <path d="M3 13h18"/>
+                    </svg>
+                </a>
             </div>
         </div>
     </header>'''
@@ -305,8 +316,72 @@ def home_page(apps, lang):
     return page(lang, paths, t["home_title"], t["home_desc"], None, header, body, jsonld)
 
 
+def portfolio_page(pf, lang):
+    t, m = T[lang], pf[lang]
+    header = f'''<header class="detail-header">
+        <div class="container">
+            <a href="{home_path(lang)}" class="back-link">&larr; {t["back"]}</a>
+        </div>
+    </header>'''
+    stats = "".join(f'<li><strong>{e(n)}</strong><span>{e(label)}</span></li>' for n, label in m["stats"])
+    skills = "".join(f"<dt>{e(k)}</dt><dd>{e(v)}</dd>" for k, v in m["skills"])
+    projects = "".join(
+        f'''
+                    <div class="pf-project">
+                        <h3>{e(p["name"])}</h3>
+                        <p class="pf-tag">{e(p["tag"])}</p>
+                        <ul>{"".join(f"<li>{e(x)}</li>" for x in p["points"])}</ul>
+                    </div>''' for p in m["projects"])
+    earlier = "".join(f"<li>{e(x)}</li>" for x in m["earlier"])
+    career = "".join(f"<li><span>{e(y)}</span>{e(d)}</li>" for y, d in m["career"])
+    certs = "".join(f"<li>{e(x)}</li>" for x in m["certs"])
+    body = f'''            <article class="app-detail portfolio">
+                <h1>Kevin Kam</h1>
+                <p class="pf-role">{e(m["role"])}</p>
+                <p class="app-detail-description">{e(m["summary"])}</p>
+                <ul class="pf-stats">{stats}</ul>
+                <section class="pf-section">
+                    <h2>{e(m["h_skills"])}</h2>
+                    <dl class="pf-skills">{skills}</dl>
+                </section>
+                <section class="pf-section">
+                    <h2>{e(m["h_projects"])}</h2>{projects}
+                </section>
+                <section class="pf-section">
+                    <h2>{e(m["h_personal"])}</h2>
+                    <p>{e(m["personal"])}</p>
+                    <p><a class="btn btn-primary" href="{home_path(lang)}">{e(m["personal_link"])}</a></p>
+                </section>
+                <section class="pf-section">
+                    <h2>{e(m["h_earlier"])}</h2>
+                    <ul class="pf-plain">{earlier}</ul>
+                </section>
+                <section class="pf-section">
+                    <h2>{e(m["h_career"])}</h2>
+                    <ul class="pf-career">{career}</ul>
+                </section>
+                <section class="pf-section">
+                    <h2>{e(m["h_certs"])}</h2>
+                    <ul class="pf-plain">{certs}</ul>
+                </section>
+                <section class="pf-section">
+                    <h2>{e(m["h_work"])}</h2>
+                    <p>{e(m["work"])}</p>
+                </section>
+            </article>'''
+    jsonld = {
+        "@context": "https://schema.org", "@type": "ProfilePage", "inLanguage": lang,
+        "mainEntity": {
+            "@type": "Person", "name": "Kevin Kam", "jobTitle": m["role"], "url": SITE + portfolio_path(lang),
+            "knowsAbout": ["iOS", "Android", "macOS", "Swift", "Objective-C", "Kotlin", "Flutter", "Bluetooth Low Energy"],
+        },
+    }
+    paths = {code: portfolio_path(code) for code in LANGS}
+    return page(lang, paths, m["title"], m["description"], None, header, body, jsonld)
+
+
 def sitemap(apps):
-    groups = [{code: home_path(code) for code in LANGS}]
+    groups = [{code: home_path(code) for code in LANGS}, {code: portfolio_path(code) for code in LANGS}]
     groups += [{code: app_path(code, a["slug"]) for code in LANGS} for a in apps]
     urls = []
     for paths in groups:
@@ -331,8 +406,10 @@ def main():
     missing = [a["slug"] for a in apps if a["slug"] not in seo]
     if missing:
         raise SystemExit(f"Add these slugs to tools/seo.json: {', '.join(missing)}")
+    portfolio = json.loads((ROOT / "tools/portfolio.json").read_text(encoding="utf-8"))
     for lang in LANGS:
         write(home_path(lang) + "index.html", home_page(apps, lang))
+        write(portfolio_path(lang) + "index.html", portfolio_page(portfolio, lang))
         for app in apps:
             write(app_path(lang, app["slug"]) + "index.html", app_page(app, seo[app["slug"]], lang))
     write("sitemap.xml", sitemap(apps))

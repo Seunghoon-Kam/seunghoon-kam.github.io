@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kevin Kam Portfolio - iOS, Android and macOS App Developer (BLE, Dashcam, Video)</title>
+    <meta name="description" content="Portfolio of a native iOS, Android and macOS app developer with 24 years of experience: BLE device apps, dashcam companion apps, video playback and streaming, hybrid apps and Flutter.">
+    <link rel="canonical" href="https://seunghoon-kam.github.io/portfolio/">
+    <link rel="alternate" hreflang="en" href="https://seunghoon-kam.github.io/portfolio/">
+    <link rel="alternate" hreflang="ko" href="https://seunghoon-kam.github.io/ko/portfolio/">
+    <link rel="alternate" hreflang="x-default" href="https://seunghoon-kam.github.io/portfolio/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Kevin Kam">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Kevin Kam Portfolio - iOS, Android and macOS App Developer (BLE, Dashcam, Video)">
+    <meta property="og:description" content="Portfolio of a native iOS, Android and macOS app developer with 24 years of experience: BLE device apps, dashcam companion apps, video playback and streaming, hybrid apps and Flutter.">
+    <meta property="og:url" content="https://seunghoon-kam.github.io/portfolio/">
+    <meta name="twitter:card" content="summary">
+    <link rel="stylesheet" href="../assets/css/style.css?v=371026ea">
+    <script>
+    (function () {
+        if (/bot|crawl|spider|slurp|yeti|google|bing|daum/i.test(navigator.userAgent)) return;
+        var chosen;
+        try { chosen = sessionStorage.lang; } catch (e) {}
+        var wanted = chosen || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+        if (wanted !== "en") {
+            location.replace("../ko/portfolio/" + (location.protocol === "file:" ? "index.html" : ""));
+        }
+    })();
+    </script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "inLanguage": "en", "mainEntity": {"@type": "Person", "name": "Kevin Kam", "jobTitle": "iOS · Android · macOS App Developer", "url": "https://seunghoon-kam.github.io/portfolio/", "knowsAbout": ["iOS", "Android", "macOS", "Swift", "Objective-C", "Kotlin", "Flutter", "Bluetooth Low Energy"]}}</script>
+</head>
+<body>
+    <header class="detail-header">
+        <div class="container">
+            <a href="../" class="back-link">&larr; Back to Apps</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <article class="app-detail portfolio">
+                <h1>Kevin Kam</h1>
+                <p class="pf-role">iOS · Android · macOS App Developer</p>
+                <p class="app-detail-description">I am a developer with 24 years of experience who builds phone apps and desktop viewers on my own, from planning to store release and support. My strongest areas are Bluetooth (BLE) device apps, dashcam and camera companion apps, and video playback and streaming. I am used to working remotely as a contractor.</p>
+                <ul class="pf-stats"><li><strong>24 yrs</strong><span>of development (2000-2025)</span></li><li><strong>Solo</strong><span>build, release and support end to end</span></li><li><strong>10+</strong><span>own apps live in the stores</span></li><li><strong>3 platforms</strong><span>iOS · Android · macOS</span></li></ul>
+                <section class="pf-section">
+                    <h2>Skills</h2>
+                    <dl class="pf-skills"><dt>Languages</dt><dd>Swift, Objective-C, Kotlin, Java, Dart (Flutter), C/C++</dd><dt>Platforms</dt><dd>iOS, macOS (AppKit), Android, Flutter, Windows (MFC)</dd><dt>Connectivity</dt><dd>BLE (GATT, notifications), WiFi-Direct, REST API, RTMP, WebView-to-native bridges</dd><dt>Video and maps</dt><dd>ffmpeg, libVLC, streaming and synced playback, Google and Baidu map clustering, GPS and OBD driving-data charts</dd><dt>Services</dt><dd>In-app subscriptions, push notifications, Facebook and YouTube live broadcast, TestFlight, App Store and Google Play releases</dd><dt>Tools</dt><dd>Xcode, Android Studio, Git, SVN, AI coding tools such as Cursor</dd></dl>
+                </section>
+                <section class="pf-section">
+                    <h2>Selected projects</h2>
+                    <div class="pf-project">
+                        <h3>BlackVue cloud dashcam app (iOS)</h3>
+                        <p class="pf-tag">iOS · Objective-C · 2016-2025</p>
+                        <ul><li>Sole developer and maintainer of an app that connects to a dashcam through a server or WiFi-Direct for Live View, file streaming and device settings</li><li>Built in-app subscriptions, multi-live view, live broadcast to Facebook and YouTube, and push notifications</li><li>Location display and clustering with Google and Baidu map SDKs; REST API features for accounts, camera settings, bookmarks, sharing, driving reports and GPS tracking</li><li>Introduced TestFlight internal and external distribution</li></ul>
+                    </div>
+                    <div class="pf-project">
+                        <h3>BlackVue Viewer (macOS)</h3>
+                        <p class="pf-tag">macOS · Objective-C/Swift · 2016-2018</p>
+                        <ul><li>Built a new cloud-connected macOS viewer: Live View, remote file playback and download, device settings</li><li>Wrote an RTMP player on top of ffmpeg</li><li>Location display and clustering with a map JavaScript API, plus push notifications</li></ul>
+                    </div>
+                    <div class="pf-project">
+                        <h3>Cimilre Free-T wearable breast pump</h3>
+                        <p class="pf-tag">iOS · Android · BLE</p>
+                        <ul><li>Scanning, pairing and connecting to the device, analysing its GATT services, and sending control commands as a byte protocol</li><li>Power, mode and level control with live status through BLE notifications</li><li>Connection, disconnection and reconnection handling; stability across app lifecycle and OS versions; low-level Android BLE implementation</li></ul>
+                    </div>
+                    <div class="pf-project">
+                        <h3>Dashcam app and PC viewer (LIMA for iOS, Portland for macOS)</h3>
+                        <p class="pf-tag">iOS · macOS · Video</p>
+                        <ul><li>iOS app: device connection, Live View and streaming, video download and management, WiFi connection state</li><li>macOS viewer: front and rear video played in sync, timeline control, zoom and full screen</li><li>GPS route map and charts for speed, RPM and brake data, layouts that change with OBD support, tuned playback of large video files</li></ul>
+                    </div>
+                    <div class="pf-project">
+                        <h3>WebView hybrid apps (commerce, payment, business)</h3>
+                        <p class="pf-tag">iOS · Android · Swift/Kotlin/Java</p>
+                        <ul><li>Developed the native side of seven apps, including an online food mall, a B2B food-distribution service, a global payment service and a CRM</li><li>Designed the Web-to-native bridge, connected push notifications to web screens, and integrated payment modules and external SDKs</li><li>Provided camera, file upload and device-information access, plus store releases and updates</li></ul>
+                    </div>
+                    <div class="pf-project">
+                        <h3>Wildlife management system</h3>
+                        <p class="pf-tag">Flutter · iOS · Android</p>
+                        <ul><li>Built a public-sector app, made under an agreement with the environment ministry and local governments, as the only developer in Flutter</li><li>Handled new OS changes and OS permission requirements, improved lifecycle and performance, and managed store releases</li></ul>
+                    </div>
+                    <div class="pf-project">
+                        <h3>AK Control and AK Connect 2.0</h3>
+                        <p class="pf-tag">iOS</p>
+                        <ul><li>Built the AK Control iOS app and maintained the AK Connect 2.0 app</li></ul>
+                    </div>
+                    <div class="pf-project">
+                        <h3>360-degree camera apps (LOOK360, 360fly)</h3>
+                        <p class="pf-tag">iOS · Android · BLE · WiFi · 2014-2015</p>
+                        <ul><li>Device control and firmware update over BLE; streaming, download and settings over WiFi</li><li>Camera settings through a REST API, file download and management, and app class design</li></ul>
+                    </div>
+                </section>
+                <section class="pf-section">
+                    <h2>Personal apps</h2>
+                    <p>I plan, design and build my own apps for iOS, Android and macOS, and run about ten of them in the stores: puzzle and party games, utilities such as a noise meter, learning apps, and a personality test built with Flutter.</p>
+                    <p><a class="btn btn-primary" href="../">See all apps</a></p>
+                </section>
+                <section class="pf-section">
+                    <h2>Earlier work</h2>
+                    <ul class="pf-plain"><li>Windows CE media players: Flash Lite UI integration, image library porting, wireless file transfer</li><li>Windows device managers and viewers: ten languages, DRM music integration, auto-update, libVLC and FFMPEG playback, NSIS installers</li><li>First iOS apps (from 2010): English study, photo sharing and server-connected apps</li><li>Licence plate recognition software: candidate search algorithm and RS232 communication</li></ul>
+                </section>
+                <section class="pf-section">
+                    <h2>Career summary</h2>
+                    <ul class="pf-career"><li><span>2020-2025</span>Remote contractor · sole developer and maintainer of dashcam, BLE, hybrid and Flutter apps</li><li><span>2016-2019</span>Principal engineer · iOS and macOS cloud apps</li><li><span>2012-2016</span>Senior engineer · iOS, Android and Windows camera and dashcam apps, BLE and video</li><li><span>2010-2012</span>Manager · iOS apps and Windows CE device software</li><li><span>2004-2010</span>Manager · media player devices and PC software in C++</li><li><span>2000-2003</span>Engineer · image recognition software for Windows and DOS</li></ul>
+                </section>
+                <section class="pf-section">
+                    <h2>Certifications</h2>
+                    <ul class="pf-plain"><li>Engineer Information Processing (Korea)</li><li>Internet Information Search Specialist, Level 1 (Korea)</li></ul>
+                </section>
+                <section class="pf-section">
+                    <h2>How I work</h2>
+                    <p>I prefer contract and freelance work that I can do remotely. You can hand me everything from requirements to implementation, store release and support. Please contact me at the email below.</p>
+                </section>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Kevin Kam. All rights reserved.</p>
+            <p class="contact">Contact: <a href="mailto:rka777@gmail.com">rka777@gmail.com</a></p>
+            <p class="contact"><a href="../ko/portfolio/" lang="ko" hreflang="ko" onclick="try{sessionStorage.lang='ko'}catch(e){}">한국어</a></p>
+        </div>
+    </footer>
+    <script>
+    // Opened from disk, a folder link would show a file list instead of the page.
+    if (location.protocol === "file:") {
+        document.querySelectorAll('a[href$="/"]:not([href^="http"])').forEach(function (a) {
+            a.setAttribute("href", a.getAttribute("href") + "index.html");
+        });
+    }
+    </script>
+</body>
+</html>
