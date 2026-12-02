@@ -79,6 +79,24 @@
         "company": "㈜피타소프트 (수석연구원)"
       },
       {
+        "name": "AK Control · AK Connect 2.0",
+        "tag": "iOS",
+        "points": [
+          "AK Control iOS 앱 제작과 AK Connect 2.0 앱 유지보수"
+        ],
+        "company": "위시켓 프로젝트 · 고객사 드림어스 컴퍼니",
+        "links": [
+          [
+            "AK Control · App Store",
+            "https://apps.apple.com/app/ak-control/id1593156376"
+          ],
+          [
+            "AK Connect 2.0 · App Store",
+            "https://apps.apple.com/app/ak-connect-2-0/id1234139510"
+          ]
+        ]
+      },
+      {
         "name": "웨어러블 유축기 Cimilre Free-T",
         "tag": "iOS · Android · BLE",
         "points": [
@@ -160,24 +178,6 @@
           [
             "Google Play",
             "https://play.google.com/store/apps/details?id=com.kowildlife.app"
-          ]
-        ]
-      },
-      {
-        "name": "AK Control · AK Connect 2.0",
-        "tag": "iOS",
-        "points": [
-          "AK Control iOS 앱 제작과 AK Connect 2.0 앱 유지보수"
-        ],
-        "company": "위시켓 프로젝트 · 고객사 드림어스 컴퍼니",
-        "links": [
-          [
-            "AK Control · App Store",
-            "https://apps.apple.com/app/ak-control/id1593156376"
-          ],
-          [
-            "AK Connect 2.0 · App Store",
-            "https://apps.apple.com/app/ak-connect-2-0/id1234139510"
           ]
         ]
       },
@@ -316,6 +316,24 @@
         "company": "Pittasoft (principal engineer)"
       },
       {
+        "name": "AK Control and AK Connect 2.0",
+        "tag": "iOS",
+        "points": [
+          "Built the AK Control iOS app and maintained the AK Connect 2.0 app"
+        ],
+        "company": "Wishket project · client: Dreamus Company",
+        "links": [
+          [
+            "AK Control · App Store",
+            "https://apps.apple.com/app/ak-control/id1593156376"
+          ],
+          [
+            "AK Connect 2.0 · App Store",
+            "https://apps.apple.com/app/ak-connect-2-0/id1234139510"
+          ]
+        ]
+      },
+      {
         "name": "Cimilre Free-T wearable breast pump",
         "tag": "iOS · Android · BLE",
         "points": [
@@ -397,24 +415,6 @@
           [
             "Google Play",
             "https://play.google.com/store/apps/details?id=com.kowildlife.app"
-          ]
-        ]
-      },
-      {
-        "name": "AK Control and AK Connect 2.0",
-        "tag": "iOS",
-        "points": [
-          "Built the AK Control iOS app and maintained the AK Connect 2.0 app"
-        ],
-        "company": "Wishket project · client: Dreamus Company",
-        "links": [
-          [
-            "AK Control · App Store",
-            "https://apps.apple.com/app/ak-control/id1593156376"
-          ],
-          [
-            "AK Connect 2.0 · App Store",
-            "https://apps.apple.com/app/ak-connect-2-0/id1234139510"
           ]
         ]
       },
