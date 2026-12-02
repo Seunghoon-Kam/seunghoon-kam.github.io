@@ -573,3 +573,16 @@ footer a:hover {
 @media (max-width: 600px) {
     .pf-career li { flex-direction: column; gap: 0; }
 }
+.pf-company { margin: 2px 0 0; font-size: 0.9rem; color: var(--text-light); }
+.pf-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.pf-links a {
+    padding: 6px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    background: white;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+.pf-links a:hover { border-color: var(--primary-color); }

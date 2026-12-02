@@ -316,6 +316,12 @@ def home_page(apps, lang):
     return page(lang, paths, t["home_title"], t["home_desc"], None, header, body, jsonld)
 
 
+def store_row(project):
+    links = "".join(
+        f'<a href="{e(url)}" target="_blank" rel="noopener">{e(label)}</a>' for label, url in project.get("links", []))
+    return f'\n                        <p class="pf-links">{links}</p>' if links else ""
+
+
 def portfolio_page(pf, lang):
     t, m = T[lang], pf[lang]
     header = f'''<header class="detail-header">
@@ -329,8 +335,9 @@ def portfolio_page(pf, lang):
         f'''
                     <div class="pf-project">
                         <h3>{e(p["name"])}</h3>
+                        <p class="pf-company">{e(p["company"])}</p>
                         <p class="pf-tag">{e(p["tag"])}</p>
-                        <ul>{"".join(f"<li>{e(x)}</li>" for x in p["points"])}</ul>
+                        <ul>{"".join(f"<li>{e(x)}</li>" for x in p["points"])}</ul>{store_row(p)}
                     </div>''' for p in m["projects"])
     earlier = "".join(f"<li>{e(x)}</li>" for x in m["earlier"])
     career = "".join(f"<li><span>{e(y)}</span>{e(d)}</li>" for y, d in m["career"])
