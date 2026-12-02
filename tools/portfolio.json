@@ -436,7 +436,7 @@
       "iriver (2004-2010): Windows CE media players (Flash Lite UI integration, image library porting, wireless file transfer) and PC managers and viewers (ten languages, DRM music integration, auto-update, NSIS installers)",
       "Gamepark Holdings (2010-2012): iOS apps such as a college-exam vocabulary app, and software for a Windows CE English-study device",
       "Oceani, 오션아이 (2012-2016): Windows PC viewers (libVLC and FFMPEG playback), iOS apps such as a TOEIC vocabulary app, and photo-sharing, dating and server-connected apps",
-      "Korea Road Computer, 한국도로전산 (2000-2003): licence plate recognition software (candidate search algorithm, RS232 communication)"
+      "Korea Traffic System (2000-2003): licence plate recognition software (candidate search algorithm, RS232 communication)"
     ],
     "h_career": "Career summary",
     "career": [
@@ -462,7 +462,7 @@
       ],
       [
         "2000-2003",
-        "Korea Road Computer (한국도로전산) · engineer, image recognition software for Windows and DOS"
+        "Korea Traffic System · engineer, image recognition software for Windows and DOS"
       ]
     ],
     "h_certs": "Certifications",
