@@ -1,4 +1,70 @@
 {
+  "balloon-pop-roulette": {
+    "ko": {
+      "title": "풍선 터뜨리기 게임 무료 - 펑! 풍선 복불복 파티 앱",
+      "description": "휴대폰을 돌려 가며 풍선에 바람을 넣다가 터뜨린 사람이 지는 복불복 벌칙 게임. 펌프, 입김, 흔들기로 2명 이상이 즐겨요.",
+      "guide": {
+        "howto": "풍선 복불복 하는 법",
+        "steps": [
+          "클래식이나 스피드 모드를 고르고, 풍선을 터뜨린 사람이 받을 벌칙을 정합니다.",
+          "인원, 바람 넣는 방법, 풍선이 터지는 빠르기를 고르고 게임을 시작합니다.",
+          "자기 차례에 바람을 넣습니다. 클래식은 1~3번, 스피드는 5초 안에 넣습니다.",
+          "풍선이 그대로면 다음 사람에게 휴대폰을 넘깁니다. 터뜨린 사람이 집니다."
+        ],
+        "faq": [
+          [
+            "몇 명이 할 수 있나요?",
+            "2명 이상이 휴대폰 한 대로 즐깁니다. 이름을 넣어도 되고 번호로만 해도 됩니다."
+          ],
+          [
+            "바람은 어떻게 넣나요?",
+            "펌프 손잡이를 내렸다 놓기, 마이크에 입김 불기, 휴대폰 흔들기 중에서 고를 수 있습니다."
+          ],
+          [
+            "마이크 소리가 녹음되나요?",
+            "아니요. 입김의 세기만 재며, 소리를 녹음하거나 저장하지 않습니다."
+          ],
+          [
+            "무료인가요?",
+            "Google Play에서 무료로 내려받아 하루 10판까지 할 수 있습니다. 광고 제거를 구매하면 무제한으로 즐길 수 있습니다."
+          ]
+        ]
+      }
+    },
+    "en": {
+      "title": "Balloon Pop Roulette - Pass-and-Play Party Game",
+      "description": "Pump the balloon, pass the phone and don't let it pop. Pull, blow or shake to pump in this party game for two or more.",
+      "guide": {
+        "howto": "How to play Balloon Pop Roulette",
+        "steps": [
+          "Choose Classic or Speed, and agree on what happens to whoever pops the balloon.",
+          "Set the number of players, how to pump and how soon the balloon pops, then start the game.",
+          "On your turn, pump the balloon: 1 to 3 times in Classic, or within 5 seconds in Speed.",
+          "If it holds, pass the phone to the next player. Whoever pops it loses."
+        ],
+        "faq": [
+          [
+            "How many people can play?",
+            "Two or more, all on one phone. Add names or just use numbers."
+          ],
+          [
+            "How do I pump the balloon?",
+            "Pull the pump handle down and let go, blow into the microphone, or shake the phone."
+          ],
+          [
+            "Does the microphone record sound?",
+            "No. It only measures how hard you blow. Nothing is recorded or saved."
+          ],
+          [
+            "Is it free?",
+            "It is a free download on Google Play with 10 rounds a day. Buy ad removal to play unlimited rounds."
+          ]
+        ]
+      }
+    },
+    "category": "GameApplication",
+    "free": true
+  },
   "pirate-roulette": {
     "ko": {
       "title": "해적 룰렛 게임 무료 - 복불복 파티 게임 앱",

@@ -1,5 +1,18 @@
 const appsData = [
     {
+        "slug": "balloon-pop-roulette",
+        "name": "Balloon Pop Roulette",
+        "nameKo": "펑! 풍선 복불복",
+        "icon": "🎈",
+        "appIconUrl": "https://seunghoon-kam.github.io/assets/images/icons/balloon-pop-roulette.jpg",
+        "description": "Pump the balloon and pass the phone. Whoever makes it pop loses!",
+        "descriptionKo": "풍선에 바람을 넣고 휴대폰을 옆 사람에게 넘기세요. 터뜨린 사람이 집니다!",
+        "storeDescription": "Pump the balloon, hand the phone to the next player and hope it doesn't pop in your hands. Pull the pump handle, blow into the microphone or shake the phone.\n\nIn Classic, pump 1 to 3 times before you pass. In Speed, you have 5 seconds to pump and pass. Play with 2 or more people, choose how soon the balloon pops, and share the result as an image.\n\nThe microphone only measures how hard you blow. Nothing is recorded or saved.",
+        "storeDescriptionKo": "풍선에 바람을 넣고 다음 사람에게 휴대폰을 넘기세요. 언제 터질지는 아무도 모릅니다. 펌프 손잡이를 내리거나, 마이크에 입김을 불거나, 휴대폰을 흔들어 바람을 넣을 수 있어요.\n\n클래식은 1~3번 바람을 넣고 넘기고, 스피드는 5초 안에 바람을 넣고 넘깁니다. 2명 이상이 함께 즐기고, 풍선이 터지는 빠르기를 고르고, 결과를 이미지로 공유해 보세요.\n\n마이크는 입김의 세기만 재며, 소리를 녹음하거나 저장하지 않습니다.",
+        "screenshots": ["./assets/images/screenshots/balloon-pop-roulette/01.jpg", "./assets/images/screenshots/balloon-pop-roulette/02.jpg", "./assets/images/screenshots/balloon-pop-roulette/03.jpg"],
+        "playStoreUrl": "https://play.google.com/store/apps/details?id=kam.app.balloonpoproulette"
+    },
+    {
         "slug": "pirate-roulette",
         "name": "Pirate Roulette Mobile",
         "nameKo": "해적 룰렛 모바일",
